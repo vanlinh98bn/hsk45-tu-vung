@@ -1,0 +1,404 @@
+# Từ mở rộng theo bài (超纲词 X = ngoài đề cương HSK, 专名 P = tên riêng): bài|loại|chữ|pinyin|nghĩa
+4.01|P|高|Gāo|Cao (họ)
+4.01|P|李|Lǐ|Lý (họ)
+4.01|P|李进|Lǐ Jìn|Lý Tiến (tên người)
+4.01|P|孙月|Sūn Yuè|Tôn Nguyệt (tên người)
+4.01|P|王静|Wáng Jìng|Vương Tĩnh (tên người)
+4.01|X|亮|liàng|sáng, chiếu sáng
+4.01|X|星星|xīngxing|ngôi sao
+4.02|P|林|Lín|Lâm (họ)
+4.02|P|马克|Mǎkè|Mark (tên người)
+4.02|P|上海|Shànghǎi|Thượng Hải
+4.02|P|夏|Xià|Hạ (họ)
+4.02|P|张远|Zhāng Yuǎn|Trương Viễn (tên người)
+4.03|P|马|Mǎ|Mã (họ)
+4.03|P|小雨|Xiǎoyǔ|Tiểu Vũ (tên người)
+4.04|P|王|Wáng|Vương (họ)
+4.04|X|并|bìng|hoàn toàn (không), hề (nhấn mạnh phủ định)
+4.05|X|制冷|zhìlěng|làm lạnh
+4.06|X|会员卡|huìyuánkǎ|thẻ hội viên
+4.07|X|既|jì|vừa… (既…又… vừa… vừa…)
+4.07|X|精神|jīngshén|tinh thần
+4.07|X|流血|liúxuè|chảy máu
+4.09|P|爱迪生|Àidíshēng|Edison (nhà phát minh Mỹ)
+4.09|P|王红|Wáng Hóng|Vương Hồng (tên người)
+4.09|X|面对|miànduì|đối mặt
+4.11|P|大卫|Dàwèi|David (tên người)
+4.12|X|达到|dádào|đạt được, đạt tới
+4.12|X|事半功倍|shìbàn-gōngbèi|làm ít được nhiều (công một nửa, kết quả gấp đôi)
+4.13|P|广东省|Guǎngdōng Shěng|tỉnh Quảng Đông
+4.15|X|闹钟|nàozhōng|đồng hồ báo thức
+4.16|X|代表|dàibiǎo|đại diện, tiêu biểu cho
+4.17|P|安娜|Ānnà|Anna (tên người)
+4.17|P|长城|Chángchéng|Vạn Lý Trường Thành
+4.17|P|六一儿童节|Liù-Yī Értóng Jié|Ngày Quốc tế Thiếu nhi 1/6
+4.17|P|香山|Xiāng Shān|Hương Sơn (núi ở Bắc Kinh)
+4.17|P|亚洲|Yàzhōu|châu Á
+4.17|X|美人鱼|měirényú|nàng tiên cá
+4.18|X|方式|fāngshì|phương thức, cách thức
+4.18|X|抓|zhuā|bắt, tóm
+4.19|X|吵|chǎo|ồn ào; cãi nhau
+4.19|X|舞蹈|wǔdǎo|múa, vũ đạo
+4.20|P|长江|Cháng Jiāng|sông Trường Giang (Dương Tử)
+4.20|P|长江大桥|Chángjiāng Dàqiáo|cầu Trường Giang (Nam Kinh)
+4.20|P|首都机场|Shǒudū Jīchǎng|sân bay Thủ đô Bắc Kinh
+4.20|X|怪|guài|khá, rất (khẩu ngữ: 怪…的)
+5.01|X|叮|dīng|đốt, chích (muỗi)
+5.01|X|恩爱|ēn'ài|(vợ chồng) yêu thương thắm thiết
+5.01|X|患难与共|huànnàn-yǔgòng|hoạn nạn có nhau
+5.01|X|评委|píngwěi|giám khảo, thành viên ban giám khảo
+5.01|X|入围|rùwéi|lọt vào vòng trong
+5.01|X|瘫痪|tānhuàn|bại liệt; tê liệt
+5.01|X|歪歪扭扭|wāiwāiniǔniǔ|xiêu vẹo, ngoằn ngoèo
+5.01|X|蚊子|wénzi|con muỗi
+5.01|X|相敬如宾|xiāngjìng-rúbīn|(vợ chồng) tôn trọng nhau như khách
+5.02|X|串|chuàn|chùm, xâu, chuỗi
+5.02|X|扑|pū|nhào tới, lao vào
+5.02|X|铺|pū|trải, rải
+5.03|P|澳大利亚|Àodàlìyà|nước Úc (Australia)
+5.03|P|新西兰|Xīnxīlán|New Zealand
+5.03|P|翟峰|Zhái Fēng|Địch Phong (tên người)
+5.03|X|二手|èrshǒu|đồ cũ, hàng secondhand
+5.03|X|帆船|fānchuán|thuyền buồm
+5.03|X|海里|hǎilǐ|hải lý
+5.03|X|航行|hángxíng|đi biển, hàng hải; bay
+5.03|X|积蓄|jīxù|tiền tích cóp; tích góp
+5.03|X|艘|sōu|chiếc (lượng từ cho tàu thuyền)
+5.04|P|楚国|Chǔguó|nước Sở
+5.04|P|春秋|Chūnqiū|thời Xuân Thu (770–476 TCN)
+5.04|P|孔子|Kǒngzǐ|Khổng Tử
+5.04|P|子路|Zǐlù|Tử Lộ (học trò Khổng Tử)
+5.04|X|国君|guójūn|vua, quân vương
+5.04|X|美德|měidé|đức tính tốt
+5.04|X|团圆|tuányuán|đoàn tụ, sum họp
+5.04|X|孝敬|xiàojìng|hiếu kính, hiếu thảo
+5.04|X|镇|zhèn|thị trấn
+5.05|P|趵突泉|Bàotū Quán|suối Báo Đột (Tế Nam)
+5.05|P|鲍全|Bào Quán|Bào Toàn (tên người)
+5.05|P|东海龙王|Dōnghǎi Lóngwáng|Long Vương Biển Đông
+5.05|P|济南|Jǐnán|Tế Nam (thủ phủ Sơn Đông)
+5.05|P|舜|Shùn|vua Thuấn
+5.05|X|地势|dìshì|địa thế, địa hình
+5.05|X|火成岩|huǒchéngyán|đá mácma
+5.05|X|记载|jìzǎi|ghi chép lại
+5.05|X|埋|mái|chôn, vùi
+5.05|X|石灰岩|shíhuīyán|đá vôi
+5.05|X|天然|tiānrán|tự nhiên, thiên nhiên
+5.05|X|岩石|yánshí|đá, nham thạch
+5.05|X|玉|yù|ngọc
+5.05|X|珍珠|zhēnzhū|ngọc trai
+5.06|P|七郎|Qīláng|Thất Lang (tên người)
+5.06|P|夕|Xī|Tịch (tên quái vật)
+5.06|X|怪物|guàiwu|quái vật
+5.06|X|箭|jiàn|mũi tên
+5.06|X|农历|nónglì|âm lịch
+5.06|X|由来|yóulái|nguồn gốc
+5.07|P|李广|Lǐ Guǎng|Lý Quảng (danh tướng)
+5.07|P|西汉|Xī Hàn|nhà Tây Hán
+5.07|P|扬雄|Yáng Xióng|Dương Hùng (học giả)
+5.07|X|打猎|dǎliè|đi săn
+5.07|X|杆|gān|cây sào, cán
+5.07|X|将军|jiāngjūn|tướng quân
+5.07|X|精诚所至，金石为开|jīngchéng suǒ zhì, jīnshí wèi kāi|thành tâm thì vàng đá cũng mở (có chí thì nên)
+5.07|X|盲人|mángrén|người mù
+5.07|X|全神贯注|quánshén-guànzhù|tập trung cao độ
+5.08|X|喂养|wèiyǎng|cho ăn, nuôi
+5.08|X|橡子|xiàngzǐ|quả sồi
+5.08|X|寓言|yùyán|ngụ ngôn
+5.08|X|朝三暮四|zhāosān-mùsì|sớm ba chiều bốn (tráo trở, thay đổi thất thường)
+5.08|X|哲学家|zhéxuéjiā|nhà triết học
+5.09|P|菜市口|Càishìkǒu|Thái Thị Khẩu (địa danh Bắc Kinh)
+5.09|P|稻香村|Dàoxiāngcūn|tiệm bánh Đạo Hương Thôn
+5.09|P|广和居|Guǎnghéjū|nhà hàng Quảng Hòa Cư
+5.09|P|鲁迅|Lǔ Xùn|Lỗ Tấn (nhà văn)
+5.09|P|《呐喊》|Nàhǎn|"Gào thét" (tập truyện của Lỗ Tấn)
+5.09|P|《彷徨》|Pánghuáng|"Bàng hoàng" (tập truyện của Lỗ Tấn)
+5.09|P|郁达夫|Yù Dáfū|Úc Đạt Phu (nhà văn)
+5.09|X|行家|hángjia|người sành, chuyên gia
+5.09|X|见解|jiànjiě|kiến giải, quan điểm
+5.09|X|朦胧|ménglóng|mơ màng, lờ mờ
+5.09|X|悠悠|yōuyōu|thong thả, thảnh thơi
+5.10|P|加利福尼亚州|Jiālìfúníyà Zhōu|bang California
+5.10|P|科恩|Kē'ēn|Cohen (họ)
+5.10|P|卢米埃尔|Lúmǐ'āi'ěr|Lumière (họ)
+5.10|P|麦布里奇|Màibùlǐqí|Muybridge (nhiếp ảnh gia)
+5.10|P|斯坦福|Sītǎnfú|Stanford (tên người)
+5.10|X|奔跑|bēnpǎo|chạy nhanh, phi
+5.10|X|棍|gùn|cái gậy
+5.10|X|青蛙|qīngwā|con ếch
+5.10|X|试验|shìyàn|thí nghiệm, thử nghiệm
+5.10|X|瞬间|shùnjiān|khoảnh khắc, trong nháy mắt
+5.10|X|蹄子|tízi|móng guốc
+5.10|X|意识|yìshí|ý thức; nhận thức được
+5.11|X|过渡|guòdù|quá độ, chuyển tiếp
+5.11|X|机制|jīzhì|cơ chế
+5.11|X|清醒|qīngxǐng|tỉnh táo; tỉnh lại
+5.11|X|柔和|róuhé|dịu dàng, êm dịu
+5.11|X|肾上腺素|shènshàngxiànsù|adrenalin
+5.11|X|生物|shēngwù|sinh vật
+5.11|X|生物钟|shēngwùzhōng|đồng hồ sinh học
+5.11|X|新陈代谢|xīnchén-dàixiè|trao đổi chất
+5.11|X|血压|xuèyā|huyết áp
+5.12|P|刘炽平|Liú Chìpíng|Lưu Sí Bình (chủ tịch Tencent)
+5.12|P|梅西|Méixī|Messi (cầu thủ)
+5.12|P|腾讯|Téngxùn|Tencent (công ty)
+5.12|P|微信|Wēixìn|WeChat
+5.12|P|张小龙|Zhāng Xiǎolóng|Trương Tiểu Long (phó chủ tịch Tencent)
+5.12|X|称霸|chēngbà|xưng bá, thống trị
+5.12|X|创新|chuàngxīn|đổi mới, sáng tạo
+5.12|X|代言|dàiyán|làm người phát ngôn, đại diện quảng cáo
+5.12|X|颠球|diānqiú|tâng bóng
+5.12|X|副|fù|phó (chức vụ)
+5.12|X|覆盖|fùgài|bao phủ
+5.12|X|手笔|shǒubǐ|cách làm, tầm vóc (ra tay)
+5.12|X|通信|tōngxìn|liên lạc, thông tin
+5.12|X|用户|yònghù|người dùng
+5.12|X|直播|zhíbō|phát trực tiếp
+5.13|P|马萨诸塞州|Mǎsàzhūsài Zhōu|bang Massachusetts
+5.13|P|詹姆士·奈史密斯|Zhānmǔshì Nàishǐmìsī|James Naismith (người sáng tạo bóng rổ)
+5.13|X|锯|jù|cưa; cái cưa
+5.13|X|筐|kuāng|cái giỏ, sọt
+5.13|X|困扰|kùnrǎo|làm phiền não, quấy nhiễu
+5.13|X|栏杆|lángān|lan can
+5.13|X|顺畅|shùnchàng|trôi chảy, thông suốt
+5.13|X|思维|sīwéi|tư duy
+5.13|X|阻碍|zǔ'ài|cản trở
+5.14|P|华北|Huáběi|Hoa Bắc
+5.14|X|并列|bìngliè|đứng ngang nhau, song song
+5.14|X|封闭|fēngbì|khép kín, phong tỏa
+5.14|X|金鱼|jīnyú|cá vàng
+5.14|X|民居|mínjū|nhà dân
+5.14|X|起居|qǐjū|sinh hoạt hằng ngày
+5.14|X|情趣|qíngqù|thú vị, hứng thú
+5.14|X|四合院|sìhéyuàn|tứ hợp viện (nhà kiểu Bắc Kinh)
+5.14|X|厢房|xiāngfáng|nhà ngang, chái nhà
+5.14|X|种|zhòng|trồng
+5.14|X|走廊|zǒuláng|hành lang
+5.15|P|廉颇|Lián Pō|Liêm Pha (danh tướng)
+5.15|P|秦国|Qínguó|nước Tần
+5.15|P|战国|Zhànguó|thời Chiến Quốc (475–221 TCN)
+5.15|P|赵国|Zhàoguó|nước Triệu
+5.15|P|赵括|Zhào Kuò|Triệu Quát
+5.15|P|赵奢|Zhào Shē|Triệu Xa (danh tướng)
+5.15|X|调动|diàodòng|điều động
+5.15|X|进攻|jìngōng|tấn công
+5.15|X|军队|jūnduì|quân đội
+5.15|X|盲目|mángmù|mù quáng
+5.15|X|任命|rènmìng|bổ nhiệm
+5.15|X|散布|sànbù|tung ra, phát tán
+5.15|X|守|shǒu|giữ, canh giữ, phòng thủ
+5.15|X|谣言|yáoyán|tin đồn nhảm
+5.15|X|阵地|zhèndì|trận địa
+5.15|X|纸上谈兵|zhǐshàng-tánbīng|bàn binh trên giấy (lý thuyết suông)
+5.16|X|波动|bōdòng|dao động, lên xuống
+5.16|X|补偿|bǔcháng|bù đắp, đền bù
+5.16|X|放纵|fàngzòng|buông thả
+5.16|X|跟踪|gēnzōng|theo dõi, bám theo
+5.16|X|就餐|jiùcān|dùng bữa
+5.16|X|模式|móshì|mô thức, mô hình
+5.16|X|纳入|nàrù|đưa vào
+5.16|X|清晰|qīngxī|rõ ràng, rõ nét
+5.16|X|摄入|shèrù|hấp thu, nạp vào
+5.17|P|丹尼尔·卡内曼|Dānní'ěr Kǎnèimàn|Daniel Kahneman
+5.17|P|峰终定律|Fēng-Zhōng Dìnglǜ|định luật đỉnh–kết (Peak-End Rule)
+5.17|P|诺贝尔奖|Nuòbèi'ěr Jiǎng|giải Nobel
+5.17|X|道具|dàojù|đạo cụ
+5.17|X|高峰|gāofēng|đỉnh cao, cao điểm
+5.17|X|化妆|huàzhuāng|trang điểm
+5.17|X|淋漓尽致|línlí-jìnzhì|tận cùng, hết mức, sâu sắc
+5.17|X|终点|zhōngdiǎn|điểm cuối, đích
+5.18|X|布局|bùjú|bố cục
+5.18|X|分辨|fēnbiàn|phân biệt
+5.18|X|含意|hányì|hàm ý
+5.18|X|黑猩猩|hēixīngxing|tinh tinh
+5.18|X|区域|qūyù|khu vực
+5.18|X|涂鸦|túyā|vẽ nguệch ngoạc
+5.18|X|婴儿|yīng'ér|trẻ sơ sinh
+5.18|X|元素|yuánsù|yếu tố, nguyên tố
+5.19|X|般|bān|loại, như (一般, 这般)
+5.19|X|擀|gǎn|cán (bột)
+5.19|X|糊|hú|cháy khét
+5.19|X|焦|jiāo|cháy sém
+5.19|X|搅拌|jiǎobàn|khuấy, trộn
+5.19|X|可口|kěkǒu|ngon miệng
+5.19|X|淋|lín|rưới, tưới
+5.19|X|萝卜|luóbo|củ cải
+5.19|X|赏心悦目|shǎngxīn-yuèmù|vui mắt vui lòng
+5.19|X|少许|shǎoxǔ|một chút, chút ít
+5.19|X|丝|sī|sợi
+5.19|X|痰|tán|đờm
+5.19|X|文火|wénhuǒ|lửa nhỏ
+5.19|X|折叠|zhédié|gấp, gập
+5.20|P|护国寺|Hùguósì|phố Hộ Quốc Tự (Bắc Kinh)
+5.20|P|潘家园|Pānjiāyuán|Phan Gia Viên (chợ đồ cổ Bắc Kinh)
+5.20|X|搭|dā|dựng, gác lên
+5.20|X|毫无|háowú|hoàn toàn không
+5.20|X|连环画|liánhuánhuà|truyện tranh liên hoàn
+5.20|X|棚子|péngzi|cái lều, chòi
+5.20|X|收藏|shōucáng|sưu tầm, cất giữ
+5.20|X|摊|tān|sạp, quầy hàng
+5.20|X|题材|tícái|đề tài
+5.20|X|砖头|zhuāntou|cục gạch
+5.21|P|北京师范大学|Běijīng Shīfàn Dàxué|Đại học Sư phạm Bắc Kinh
+5.21|P|理查德·希尔斯|Lǐchádé Xī'ěrsī|Richard Sears ("chú Hán tự")
+5.21|P|《说文解字》|Shuōwén Jiězì|"Thuyết văn giải tự" (từ điển chữ Hán cổ)
+5.21|X|查询|cháxún|tra cứu
+5.21|X|创办|chuàngbàn|sáng lập
+5.21|X|繁体字|fántǐzì|chữ phồn thể
+5.21|X|方言|fāngyán|phương ngữ, tiếng địa phương
+5.21|X|疾病|jíbìng|bệnh tật
+5.21|X|简体字|jiǎntǐzì|chữ giản thể
+5.21|X|情缘|qíngyuán|mối duyên, tình duyên
+5.21|X|识别|shíbié|nhận biết, nhận dạng
+5.21|X|收集|shōují|thu thập
+5.21|X|微博|wēibó|Weibo, blog vi mô
+5.21|X|演变|yǎnbiàn|diễn biến, biến đổi
+5.21|X|真相|zhēnxiàng|chân tướng, sự thật
+5.22|P|灰姑娘|Huīgūniang|cô bé Lọ Lem
+5.22|P|《卖火柴的小女孩儿》|Mài Huǒchái de Xiǎo Nǚháir|"Cô bé bán diêm"
+5.22|X|倾向|qīngxiàng|khuynh hướng; nghiêng về
+5.22|X|人性|rénxìng|nhân tính, bản tính con người
+5.22|X|童话|tónghuà|truyện cổ tích
+5.22|X|王宫|wánggōng|cung điện
+5.22|X|拥有|yōngyǒu|sở hữu, có
+5.23|P|洛杉矶|Luòshānjī|Los Angeles
+5.23|P|牛津大学|Niújīn Dàxué|Đại học Oxford
+5.23|P|欧盟|Ōuméng|Liên minh châu Âu (EU)
+5.23|P|文文|Wénwen|Văn Văn (tên người)
+5.23|P|夏威夷|Xiàwēiyí|Hawaii
+5.23|X|横|héng|ngang
+5.23|X|让步|ràngbù|nhượng bộ
+5.23|X|隐约|yǐnyuē|lờ mờ, thấp thoáng
+5.24|P|郝琳硕|Hǎo Línshuò|Hác Lâm Thạc (tên người)
+5.24|P|云南|Yúnnán|tỉnh Vân Nam
+5.24|P|赵福根|Zhào Fúgēn|Triệu Phúc Căn (tên người)
+5.24|X|家访|jiāfǎng|(giáo viên) thăm nhà học sinh
+5.24|X|留守|liúshǒu|ở lại trông nom (trẻ ở nhà khi bố mẹ đi làm xa)
+5.24|X|排练|páiliàn|tập dượt
+5.24|X|青壮年|qīngzhuàngnián|thanh niên và trung niên
+5.24|X|舞蹈|wǔdǎo|múa, vũ đạo
+5.24|X|支教|zhījiào|tình nguyện dạy học ở vùng khó khăn
+5.25|X|舱|cāng|khoang (tàu, máy bay)
+5.25|X|沉|chén|chìm
+5.25|X|返航|fǎnháng|quay về (tàu, máy bay)
+5.25|X|风浪|fēnglàng|sóng gió
+5.25|X|负重|fùzhòng|mang vác nặng
+5.25|X|根基|gēnjī|nền móng, căn cơ
+5.25|X|和尚|héshang|hòa thượng, nhà sư
+5.25|X|猛烈|měngliè|mãnh liệt, dữ dội
+5.25|X|深渊|shēnyuān|vực sâu
+5.25|X|万丈|wànzhàng|muôn trượng (rất cao, rất sâu)
+5.25|X|效应|xiàoyìng|hiệu ứng
+5.25|X|钟|zhōng|chuông
+5.26|P|比尔·盖茨|Bǐ'ěr Gàicí|Bill Gates
+5.26|P|印加|Yìnjiā|đế chế Inca
+5.26|X|被动|bèidòng|bị động
+5.26|X|闭关|bìguān|bế quan, ở ẩn tu luyện
+5.26|X|丛林|cónglín|rừng rậm
+5.26|X|得罪|dézuì|đắc tội, làm mất lòng
+5.26|X|反省|fǎnxǐng|tự kiểm điểm, xét lại bản thân
+5.26|X|雇|gù|thuê (người)
+5.26|X|健步如飞|jiànbù-rúfēi|bước đi nhanh như bay
+5.26|X|来|lái|khoảng, chừng (sau số tròn)
+5.26|X|灵魂|línghún|linh hồn
+5.26|X|忙碌|mánglù|bận rộn
+5.26|X|奴隶|núlì|nô lệ
+5.26|X|习俗|xísú|phong tục
+5.26|X|虚伪|xūwěi|giả dối
+5.26|X|一连|yìlián|liền một mạch, liên tiếp
+5.26|X|哲理|zhélǐ|triết lý
+5.27|X|不假思索|bùjiǎ-sīsuǒ|không cần suy nghĩ
+5.27|X|犯|fàn|phạm (lỗi, tội)
+5.27|X|服气|fúqì|tâm phục
+5.27|X|过于|guòyú|quá, quá mức
+5.27|X|将军|jiāngjūn|tướng quân; chiếu tướng (cờ)
+5.27|X|局|jú|ván (cờ), cuộc
+5.27|X|屡|lǚ|nhiều lần, liên tục
+5.27|X|心态|xīntài|tâm thái, trạng thái tâm lý
+5.28|P|《非你莫属》|Fēi Nǐ Mò Shǔ|"Không ai khác ngoài bạn" (chương trình tìm việc)
+5.28|P|国贸|Guómào|Quốc Mậu (khu CBD Bắc Kinh)
+5.28|P|鼓楼大街|Gǔlóu Dàjiē|phố Cổ Lâu
+5.28|P|刘辰|Liú Chén|Lưu Thần (tên người)
+5.28|P|天安门东|Tiān'ānmén Dōng|ga Đông Thiên An Môn
+5.28|P|天津卫视|Tiānjīn Wèishì|Đài truyền hình vệ tinh Thiên Tân
+5.28|X|才艺|cáiyì|tài nghệ
+5.28|X|乘|chéng|đi (xe, tàu), đáp
+5.28|X|顾问|gùwèn|cố vấn
+5.28|X|就业|jiùyè|có việc làm
+5.28|X|情侣|qínglǚ|đôi tình nhân
+5.28|X|现场|xiànchǎng|hiện trường, tại chỗ
+5.28|X|执着|zhízhuó|kiên trì, cố chấp
+5.28|X|职位|zhíwèi|chức vụ, vị trí
+5.28|X|制订|zhìdìng|lập ra, soạn thảo (kế hoạch)
+5.28|X|专注|zhuānzhù|chuyên tâm
+5.29|P|建伟|Jiànwěi|Kiến Vĩ (tên người)
+5.29|X|饱和|bǎohé|bão hòa
+5.29|X|诚信|chéngxìn|thành tín, trung thực
+5.29|X|倒闭|dǎobì|phá sản, đóng cửa
+5.29|X|额|é|định mức, số lượng
+5.29|X|垮|kuǎ|sụp đổ
+5.29|X|垄断|lǒngduàn|lũng đoạn, độc quyền
+5.29|X|生态|shēngtài|sinh thái
+5.29|X|适当|shìdàng|thích hợp, thỏa đáng
+5.29|X|维持|wéichí|duy trì
+5.30|X|存活|cúnhuó|sống sót
+5.30|X|活力|huólì|sức sống
+5.30|X|佳|jiā|tốt, đẹp
+5.30|X|鲇鱼|niányú|cá trê
+5.30|X|潜力|qiánlì|tiềm năng
+5.30|X|沙丁鱼|shādīngyú|cá mòi
+5.30|X|天敌|tiāndí|thiên địch
+5.30|X|挖掘|wājué|đào bới, khai thác
+5.30|X|旺盛|wàngshèng|dồi dào, mạnh mẽ
+5.30|X|危机|wēijī|khủng hoảng
+5.30|X|无意|wúyì|vô ý, tình cờ
+5.31|X|八成|bāchéng|tám phần, chắc là
+5.31|X|门槛|ménkǎn|ngưỡng cửa
+5.31|X|请愿书|qǐngyuànshū|đơn thỉnh nguyện
+5.31|X|社区|shèqū|khu dân cư, cộng đồng
+5.31|X|身段|shēnduàn|dáng vẻ, thái độ
+5.31|X|值班|zhíbān|trực ban
+5.32|X|车祸|chēhuò|tai nạn xe
+5.32|X|洪水|hóngshuǐ|lũ lụt
+5.32|X|生存|shēngcún|sinh tồn
+5.32|X|尾气|wěiqì|khí thải xe
+5.33|P|欧洲环境保护署|Ōuzhōu Huánjìng Bǎohù Shǔ|Cơ quan Môi trường châu Âu
+5.33|P|佩·詹森|Pèi Zhānsēn|Pay Jensen (tên người)
+5.33|X|不妨|bùfáng|cứ thử, không ngại
+5.33|X|根治|gēnzhì|trị tận gốc
+5.33|X|家常|jiācháng|chuyện thường ngày trong nhà
+5.33|X|解放|jiěfàng|giải phóng
+5.33|X|图|tú|mưu cầu, ham
+5.33|X|招儿|zhāor|chiêu, cách, mẹo
+5.34|X|斑|bān|đốm, vằn
+5.34|X|保养|bǎoyǎng|bảo dưỡng, chăm sóc
+5.34|X|充当|chōngdāng|đảm nhiệm, đóng vai
+5.34|X|寄生|jìshēng|ký sinh
+5.34|X|坑|kēng|hố
+5.34|X|老鹰|lǎoyīng|chim ưng, diều hâu
+5.34|X|区分|qūfēn|phân biệt
+5.34|X|沙子|shāzi|cát
+5.34|X|洗礼|xǐlǐ|lễ rửa tội; thử thách
+5.34|X|知更鸟|zhīgēngniǎo|chim cổ đỏ
+5.34|X|啄|zhuó|mổ
+5.35|X|抽|chōu|rút, hút
+5.35|X|汗腺|hànxiàn|tuyến mồ hôi
+5.35|X|毛孔|máokǒng|lỗ chân lông
+5.35|X|冒|mào|bốc lên, toát ra
+5.35|X|梢|shāo|ngọn, đầu cành
+5.35|X|释放|shìfàng|giải phóng, thả ra
+5.35|X|炎热|yánrè|nóng bức
+5.35|X|荫凉|yìnliáng|râm mát
+5.35|X|蒸腾|zhēngténg|bốc hơi
+5.35|X|枝干|zhīgàn|cành và thân cây
+5.36|P|老舍|Lǎo Shě|Lão Xá (nhà văn)
+5.36|X|暴雨|bàoyǔ|mưa rào, mưa lớn
+5.36|X|分享|fēnxiǎng|chia sẻ
+5.36|X|回报|huíbào|báo đáp, đền đáp
+5.36|X|菊花|júhuā|hoa cúc
+5.36|X|乐趣|lèqù|niềm vui, thú vui
+5.36|X|抢救|qiǎngjiù|cấp cứu, cứu
+5.36|X|施肥|shīféi|bón phân
+5.36|X|昙花|tánhuā|hoa quỳnh
+5.36|X|砸|zá|đập, nện
+5.36|X|真理|zhēnlǐ|chân lý

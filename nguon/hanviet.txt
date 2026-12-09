@@ -1,0 +1,2524 @@
+# Âm Hán Việt: chữ|pinyin|âm Hán Việt (tự sinh từ CC-CEDICT + hanviet-pinyin-wordlist, có thể sửa tay)
+爱情|àiqíng|ái tình
+安排|ānpái|an bài
+安全|ānquán|an toàn
+按时|ànshí|án thời
+按照|ànzhào|án chiếu
+暗|àn|ám
+包括|bāokuò|bao quát
+保护|bǎohù|bảo hộ
+保证|bǎozhèng|bảo chứng
+报道|bàodào|báo đạo
+报名|bàomíng|báo danh
+抱|bào|bão
+抱歉|bàoqiàn|bão khiểm
+倍|bèi|bội
+本来|běnlái|bản lai
+笨|bèn|đần
+笔记本|bǐjìběn|bút ký bản
+毕业|bìyè|tất nghiệp
+遍|biàn|biến
+标准|biāozhǔn|tiêu chuẩn
+表达|biǎodá|biểu đạt
+表格|biǎogé|biểu cách
+表扬|biǎoyáng|biểu dương
+饼干|bǐnggān|bánh can
+并且|bìngqiě|tịnh thả
+博士|bóshì|bác sĩ
+不但|búdàn|bất đãn
+不得不|bùdébù|bất đắc bất
+不管|bùguǎn|bất quản
+不过|búguò|bất quá
+不仅|bùjǐn|bất cận
+部分|bùfen|bộ phận
+擦|cā|sát
+猜|cāi|sai
+材料|cáiliào|tài liệu
+参观|cānguān|tham quan
+差不多|chàbuduō|sai bất đa
+尝|cháng|thường
+场|chǎng|trường
+超过|chāoguò|siêu quá
+吵|chǎo|sảo
+成功|chénggōng|thành công
+成熟|chéngshú|thành thục
+成为|chéngwéi|thành vi
+诚实|chéngshí|thành thực
+乘坐|chéngzuò|thừa tọa
+吃惊|chījīng|cật kinh
+抽烟|chōuyān|trừu yên
+出差|chūchāi|xuất sai
+出发|chūfā|xuất phát
+出生|chūshēng|xuất sinh
+传真|chuánzhēn|truyền chân
+窗户|chuānghu|song hộ
+词典|cídiǎn|từ điển
+从来|cónglái|tòng lai
+粗心|cūxīn|thô tâm
+答案|dá'àn|đáp án
+打扮|dǎban|đả ban
+打扰|dǎrǎo|đả nhiễu
+打印|dǎyìn|đả ấn
+打折|dǎzhé|đả chiết
+打针|dǎzhēn|đả châm
+大夫|dàifu|đại phu
+大概|dàgài|đại khái
+大使馆|dàshǐguǎn|đại sử quán
+大约|dàyuē|đại ước
+代表|dàibiǎo|đại biểu
+代替|dàitì|đại thế
+戴|dài|đội
+弹|tán|đàn
+当|dāng|đương
+当地|dāngdì|đương địa
+当时|dāngshí|đương thời
+刀|dāo|đao
+导游|dǎoyóu|đạo du
+到处|dàochù|đáo xứ
+到底|dàodǐ|đáo để
+道歉|dàoqiàn|đạo khiểm
+地球|dìqiú|địa cầu
+地址|dìzhǐ|địa chỉ
+得意|déyì|đắc ý
+等|děng|đẳng
+底|dǐ|để
+调查|diàochá|điệu tra
+掉|diào|điệu
+丢|diū|đâu
+动作|dòngzuò|động tác
+堵车|dǔchē|đổ xa
+肚子|dùzi|đỗ tử
+断|duàn|đoạn
+对|duì|đối
+对话|duìhuà|đối thoại
+对面|duìmiàn|đối diện
+顿|dùn|đốn
+朵|duǒ|đóa
+儿童|értóng|nhi đồng
+而|ér|nhi
+发|fā|phát
+发生|fāshēng|phát sinh
+发展|fāzhǎn|phát triển
+法律|fǎlǜ|pháp luật
+翻译|fānyì|phiên dịch
+烦恼|fánnǎo|phiền não
+反对|fǎnduì|phản đối
+反映|fǎnyìng|phản ánh
+范围|fànwéi|phạm vi
+方法|fāngfǎ|phương pháp
+方面|fāngmiàn|phương diện
+方向|fāngxiàng|phương hướng
+访问|fǎngwèn|phỏng vấn
+放弃|fàngqì|phóng khí
+放暑假|fàng shǔjià|phóng thử giá
+分之|fēnzhī|phân chi
+份|fèn|phần
+丰富|fēngfù|phong phú
+风景|fēngjǐng|phong cảnh
+否则|fǒuzé|phủ tắc
+符合|fúhé|phù hợp
+父亲|fùqīn|phụ thân
+负责|fùzé|phụ trách
+复印|fùyìn|phức ấn
+复杂|fùzá|phức tạp
+富|fù|phú
+改变|gǎibiàn|cải biến
+感动|gǎndòng|cảm động
+感觉|gǎnjué|cảm giác
+感情|gǎnqíng|cảm tình
+感谢|gǎnxiè|cảm tạ
+干|gàn|cán
+干杯|gānbēi|can bôi
+干燥|gānzào|can táo
+刚刚|gānggāng|cương cương
+高级|gāojí|cao cấp
+个子|gèzi|cá tử
+各|gè|các
+工具|gōngjù|công cụ
+工资|gōngzī|công tư
+公里|gōnglǐ|công lý
+共同|gòngtóng|cộng đồng
+购物|gòuwù|cấu vật
+够|gòu|cú
+估计|gūjì|cổ kế
+孤单|gūdān|cô đơn
+鼓励|gǔlì|cổ lệ
+鼓掌|gǔzhǎng|cổ chưởng
+故意|gùyì|cố ý
+顾客|gùkè|cố khách
+挂|guà|quải
+关键|guānjiàn|quan kiện
+观众|guānzhòng|quan chúng
+管理|guǎnlǐ|quản lý
+光|guāng|quang
+广播|guǎngbō|quảng bá
+广告|guǎnggào|quảng cáo
+逛|guàng|cuống
+规定|guīdìng|quy định
+国际|guójì|quốc tế
+果然|guǒrán|quả nhiên
+过|guò|quá
+过程|guòchéng|quá trình
+咳嗽|késou|khái thấu
+海洋|hǎiyáng|hải dương
+害羞|hàixiū|hại tu
+寒假|hánjià|hàn giá
+汗|hàn|hãn
+航班|hángbān|hàng ban
+好处|hǎochu|hảo xử
+好像|hǎoxiàng|hảo tượng
+号码|hàomǎ|hiệu mã
+合格|hégé|hợp cách
+合适|héshì|hợp thích
+盒子|hézi|hạp tử
+猴子|hóuzi|hầu tử
+后悔|hòuhuǐ|hậu hối
+后来|hòulái|hậu lai
+厚|hòu|hậu
+忽然|hūrán|hốt nhiên
+互相|hùxiāng|hỗ tương
+护士|hùshi|hộ sĩ
+怀疑|huáiyí|hoài nghi
+回忆|huíyì|hồi ức
+活动|huódòng|hoạt động
+活泼|huópō|hoạt bát
+火|huǒ|hỏa
+获得|huòdé|hoạch đắc
+积极|jījí|tích cực
+积累|jīlěi|tích lụy
+基础|jīchǔ|cơ sở
+激动|jīdòng|kích động
+及时|jíshí|cập thời
+即使|jíshǐ|tức sử
+极其|jíqí|cực kỳ
+集合|jíhé|tập hợp
+计划|jìhuà|kế hoạch
+记者|jìzhě|ký giả
+技术|jìshù|kỹ thuật
+既然|jìrán|ký nhiên
+继续|jìxù|kế tục
+寄|jì|ký
+加班|jiābān|gia ban
+加油站|jiāyóuzhàn|gia du trạm
+家具|jiājù|gia cụ
+假|jiǎ|giả
+价格|jiàgé|giá cách
+坚持|jiānchí|kiên trì
+减肥|jiǎnféi|giảm phì
+减少|jiǎnshǎo|giảm thiểu
+将来|jiānglái|tương lai
+奖金|jiǎngjīn|thưởng kim
+降低|jiàngdī|giáng đê
+交|jiāo|giao
+交流|jiāoliú|giao lưu
+交通|jiāotōng|giao thông
+骄傲|jiāo'ào|kiêu ngạo
+饺子|jiǎozi|cảo tử
+教授|jiàoshòu|giáo thụ
+教育|jiàoyù|giáo dục
+接受|jiēshòu|tiếp thụ
+节约|jiéyuē|tiết ước
+结果|jiéguǒ|kết quả
+解释|jiěshì|giải thích
+尽管|jǐnguǎn|tận quản
+紧张|jǐnzhāng|khẩn trương
+进行|jìnxíng|tiến hành
+禁止|jìnzhǐ|cấm chỉ
+京剧|jīngjù|kinh kịch
+经济|jīngjì|kinh tế
+经历|jīnglì|kinh lịch
+经验|jīngyàn|kinh nghiệm
+精彩|jīngcǎi|tinh thái
+精神|jīngshen|tinh thần
+警察|jǐngchá|cảnh sát
+竞争|jìngzhēng|cạnh tranh
+竟然|jìngrán|cánh nhiên
+镜子|jìngzi|kính tử
+究竟|jiūjìng|cứu cánh
+举办|jǔbàn|cử biện
+拒绝|jùjué|cự tuyệt
+距离|jùlí|cự ly
+开玩笑|kāi wánxiào|khai ngoạn tiếu
+看法|kànfǎ|khán pháp
+考虑|kǎolǜ|khảo lự
+科学|kēxué|khoa học
+棵|kē|khỏa
+可怜|kělián|khả liên
+可是|kěshì|khả thị
+可惜|kěxī|khả tích
+肯定|kěndìng|khẳng định
+空气|kōngqì|không khí
+恐怕|kǒngpà|khủng phạ
+苦|kǔ|khổ
+宽|kuān|khoan
+困|kùn|khốn
+困难|kùnnan|khốn nan
+扩大|kuòdà|khuếch đại
+垃圾桶|lājītǒng|lạp sắc thùng
+拉|lā|lạp
+辣|là|lạt
+来不及|láibují|lai bất cập
+来得及|láidejí|lai đắc cập
+懒|lǎn|lãn
+浪费|làngfèi|lãng phí
+浪漫|làngmàn|lãng mạn
+老虎|lǎohǔ|lão hổ
+冷静|lěngjìng|lạnh tĩnh
+礼貌|lǐmào|lễ mạo
+理发|lǐfà|lý phát
+理解|lǐjiě|lý giải
+理想|lǐxiǎng|lý tưởng
+力气|lìqi|lực khí
+厉害|lìhai|lệ hại
+例如|lìrú|lệ như
+俩|liǎ|lưỡng
+连|lián|liên
+联系|liánxì|liên hệ
+凉快|liángkuai|lương khoái
+亮|liàng|lượng
+聊天|liáotiān|liêu thiên
+另外|lìngwài|lánh ngoại
+流泪|liúlèi|lưu lệ
+流利|liúlì|lưu lợi
+流行|liúxíng|lưu hành
+留|liú|lưu
+留学|liúxué|lưu học
+律师|lǜshī|luật sư
+乱|luàn|loạn
+麻烦|máfan|ma phiền
+马虎|mǎhu|mã hổ
+满|mǎn|mãn
+毛巾|máojīn|mao cân
+美丽|měilì|mỹ lệ
+梦|mèng|mộng
+密码|mìmǎ|mật mã
+免费|miǎnfèi|miễn phí
+民族|mínzú|dân tộc
+母亲|mǔqīn|mẫu thân
+目的|mùdì|mục đích
+耐心|nàixīn|nại tâm
+难道|nándào|nan đạo
+难受|nánshòu|nan thụ
+内|nèi|nội
+内容|nèiróng|nội dung
+能力|nénglì|năng lực
+年龄|niánlíng|niên linh
+农村|nóngcūn|nông thôn
+弄|nòng|lộng
+暖和|nuǎnhuo|noãn hòa
+偶尔|ǒu'ěr|ngẫu nhĩ
+排列|páiliè|bài liệt
+判断|pànduàn|phán đoạn
+陪|péi|bồi
+批评|pīpíng|phê bình
+皮肤|pífū|bì phu
+脾气|píqi|tỳ khí
+篇|piān|thiên
+骗|piàn|phiến
+乒乓球|pīngpāngqiú|binh bàng cầu
+平时|píngshí|bình thời
+瓶子|píngzi|bình tử
+破|pò|phá
+普遍|pǔbiàn|phổ biến
+其次|qícì|kỳ thứ
+其中|qízhōng|kỳ trung
+起飞|qǐfēi|khởi phi
+起来|qǐlái|khởi lai
+气候|qìhòu|khí hậu
+千万|qiānwàn|thiên vạn
+签证|qiānzhèng|thiêm chứng
+墙|qiáng|tường
+敲|qiāo|xao
+桥|qiáo|kiều
+巧克力|qiǎokèlì|xảo khắc lực
+亲戚|qīnqi|thân thích
+轻|qīng|khinh
+轻松|qīngsōng|khinh tùng
+情况|qíngkuàng|tình huống
+请假|qǐngjià|thỉnh giá
+请客|qǐngkè|thỉnh khách
+穷|qióng|cùng
+区别|qūbié|khu biệt
+取|qǔ|thủ
+全部|quánbù|toàn bộ
+缺点|quēdiǎn|khuyết điểm
+缺少|quēshǎo|khuyết thiểu
+却|què|khước
+确实|quèshí|xác thực
+群|qún|quần
+然而|rán'ér|nhiên nhi
+热闹|rènao|nhiệt náo
+人民币|rénmínbì|nhân dân tệ
+任何|rènhé|nhiệm hà
+任务|rènwu|nhiệm vụ
+扔|rēng|nhưng
+仍然|réngrán|nhưng nhiên
+日记|rìjì|nhật ký
+入口|rùkǒu|nhập khẩu
+软|ruǎn|nhuyễn
+散步|sànbù|tán bộ
+森林|sēnlín|sâm lâm
+沙发|shāfā|sa phát
+伤心|shāngxīn|thương tâm
+商量|shāngliang|thương lượng
+稍微|shāowēi|sảo vi
+社会|shèhuì|xã hội
+申请|shēnqǐng|thân thỉnh
+深|shēn|thâm
+甚至|shènzhì|thậm chí
+生活|shēnghuó|sinh hoạt
+生命|shēngmìng|sinh mệnh
+省|shěng|tỉnh
+剩|shèng|thặng
+失败|shībài|thất bại
+失望|shīwàng|thất vọng
+师傅|shīfu|sư phó
+狮子|shīzi|sư tử
+湿润|shīrùn|thấp nhuận
+十分|shífēn|thập phân
+实际|shíjì|thực tế
+实在|shízài|thực tại
+食品|shípǐn|thực phẩm
+使用|shǐyòng|sử dụng
+世纪|shìjì|thế kỷ
+市场|shìchǎng|thị trường
+试|shì|thí
+适合|shìhé|thích hợp
+适应|shìyìng|thích ứng
+收|shōu|thu
+收入|shōurù|thu nhập
+收拾|shōushi|thu thập
+首都|shǒudū|thủ đô
+首先|shǒuxiān|thủ tiên
+受不了|shòubuliǎo|thụ bất liễu
+受到|shòudào|thụ đáo
+售货员|shòuhuòyuán|thụ hóa viên
+输|shū|thâu
+熟悉|shúxī|thục tất
+数量|shùliàng|số lượng
+数字|shùzì|số tự
+帅|shuài|soái
+顺便|shùnbiàn|thuận tiện
+顺利|shùnlì|thuận lợi
+顺序|shùnxù|thuận tự
+说明|shuōmíng|thuyết minh
+硕士|shuòshì|thạc sĩ
+死|sǐ|tử
+速度|sùdù|tốc độ
+塑料袋|sùliàodài|tố liệu đại
+酸|suān|toan
+算|suàn|toán
+随便|suíbiàn|tùy tiện
+随着|suízhe|tùy trước
+孙子|sūnzi|tôn tử
+所有|suǒyǒu|sở hữu
+台|tái|đài
+抬|tái|đài
+态度|tàidu|thái độ
+谈|tán|đàm
+汤|tāng|thang
+躺|tǎng|thảng
+趟|tàng|thảng
+讨论|tǎolùn|thảo luận
+讨厌|tǎoyàn|thảo yếm
+特点|tèdiǎn|đặc điểm
+提供|tígōng|đề cung
+提前|tíqián|đề tiền
+提醒|tíxǐng|đề tỉnh
+填空|tiánkòng|điền khống
+条件|tiáojiàn|điều kiện
+停止|tíngzhǐ|đình chỉ
+挺|tǐng|đĩnh
+通过|tōngguò|thông quá
+通知|tōngzhī|thông tri
+同情|tóngqíng|đồng tình
+推|tuī|suy
+推迟|tuīchí|suy trì
+脱|tuō|thoát
+袜子|wàzi|vạt tử
+完全|wánquán|hoàn toàn
+网球|wǎngqiú|võng cầu
+网站|wǎngzhàn|võng trạm
+往|wǎng|vãng
+往往|wǎngwǎng|vãng vãng
+危险|wēixiǎn|nguy hiểm
+味道|wèidao|vị đạo
+温度|wēndù|ôn độ
+文章|wénzhāng|văn chương
+握手|wòshǒu|ác thủ
+污染|wūrǎn|ô nhiễm
+无|wú|vô
+无聊|wúliáo|vô liêu
+无论|wúlùn|vô luận
+误会|wùhuì|ngộ hội
+吸引|xīyǐn|hấp dẫn
+洗衣机|xǐyījī|tẩy y cơ
+西红柿|xīhóngshì|tây hồng thị
+咸|xián|hàm
+现代|xiàndài|hiện đại
+限制|xiànzhì|hạn chế
+羡慕|xiànmù|tiện mộ
+相反|xiāngfǎn|tương phản
+香|xiāng|hương
+详细|xiángxì|tường tế
+响|xiǎng|hưởng
+消息|xiāoxi|tiêu tức
+小说|xiǎoshuō|tiểu thuyết
+效果|xiàoguǒ|hiệu quả
+笑话|xiàohua|tiếu thoại
+心情|xīnqíng|tâm tình
+辛苦|xīnkǔ|tân khổ
+信任|xìnrèn|tín nhiệm
+信心|xìnxīn|tín tâm
+信用卡|xìnyòngkǎ|tín dụng tạp
+行|xíng|hành
+醒|xǐng|tỉnh
+兴奋|xīngfèn|hưng phấn
+幸福|xìngfú|hạnh phúc
+性别|xìngbié|tính biệt
+性格|xìnggé|tính cách
+修|xiū|tu
+许多|xǔduō|hứa đa
+血|xuè|huyết
+压力|yālì|áp lực
+牙膏|yágāo|nha cao
+亚洲|Yàzhōu|á châu
+呀|ya|nha
+严格|yángé|nghiêm cách
+严重|yánzhòng|nghiêm trọng
+研究生|yánjiūshēng|nghiên cứu sinh
+盐|yán|diêm
+演出|yǎnchū|diễn xuất
+演员|yǎnyuán|diễn viên
+阳光|yángguāng|dương quang
+养成|yǎngchéng|dưỡng thành
+样子|yàngzi|dạng tử
+邀请|yāoqǐng|yêu thỉnh
+钥匙|yàoshi|thược thi
+也许|yěxǔ|dã hứa
+叶子|yèzi|diệp tử
+页|yè|hiệt
+一切|yíqiè|nhất thiết
+以|yǐ|dĩ
+亿|yì|ức
+艺术|yìshù|nghệ thuật
+意见|yìjiàn|ý kiến
+因此|yīncǐ|nhân thử
+引起|yǐnqǐ|dẫn khởi
+饮料|yǐnliào|ẩm liệu
+印象|yìnxiàng|ấn tượng
+赢|yíng|doanh
+硬|yìng|ngạnh
+永远|yǒngyuǎn|vĩnh viễn
+勇敢|yǒnggǎn|dũng cảm
+优点|yōudiǎn|ưu điểm
+优秀|yōuxiù|ưu tú
+幽默|yōumò|u mặc
+尤其|yóuqí|vưu kỳ
+由|yóu|do
+由于|yóuyú|do ư
+有趣|yǒuqù|hữu thú
+友好|yǒuhǎo|hữu hảo
+友谊|yǒuyì|hữu nghị
+于是|yúshì|ư thị
+愉快|yúkuài|du khoái
+与|yǔ|dữ
+羽毛球|yǔmáoqiú|vũ mao cầu
+语法|yǔfǎ|ngữ pháp
+语言|yǔyán|ngữ ngôn
+预习|yùxí|dự tập
+原来|yuánlái|nguyên lai
+原谅|yuánliàng|nguyên lượng
+原因|yuányīn|nguyên nhân
+圆|yuán|viên
+约会|yuēhuì|ước hội
+阅读|yuèdú|duyệt độc
+允许|yǔnxǔ|duẫn hứa
+杂志|zázhì|tạp chí
+咱们|zánmen|ta môn
+暂时|zànshí|tạm thời
+脏|zāng|tang
+责任|zérèn|trách nhiệm
+增加|zēngjiā|tăng gia
+增长|zēngzhǎng|tăng trưởng
+窄|zhǎi|trách
+长城|Chángchéng|trường thành
+长江|Cháng Jiāng|trường giang
+招聘|zhāopìn|chiêu sính
+著名|zhùmíng|trứ danh
+真正|zhēnzhèng|chân chính
+整理|zhěnglǐ|chỉnh lý
+整齐|zhěngqí|chỉnh tề
+正常|zhèngcháng|chính thường
+正好|zhènghǎo|chính hảo
+正确|zhèngquè|chính xác
+正式|zhèngshì|chính thức
+证明|zhèngmíng|chứng minh
+之|zhī|chi
+支持|zhīchí|chi trì
+知识|zhīshi|tri thức
+直接|zhíjiē|trực tiếp
+值得|zhídé|trị đắc
+职业|zhíyè|chức nghiệp
+植物|zhíwù|thực vật
+只好|zhǐhǎo|chỉ hảo
+只要|zhǐyào|chỉ yếu
+指|zhǐ|chỉ
+至少|zhìshǎo|chí thiểu
+制造|zhìzào|chế tạo
+质量|zhìliàng|chất lượng
+中文|Zhōngwén|trung văn
+重点|zhòngdiǎn|trọng điểm
+重视|zhòngshì|trọng thị
+重新|chóngxīn|trùng tân
+周围|zhōuwéi|chu vi
+猪|zhū|trư
+逐渐|zhújiàn|trục tiệm
+主动|zhǔdòng|chủ động
+主意|zhǔyi|chủ ý
+祝贺|zhùhè|chúc hạ
+专门|zhuānmén|chuyên môn
+专业|zhuānyè|chuyên nghiệp
+赚|zhuàn|trám
+撞|zhuàng|tràng
+准确|zhǔnquè|chuẩn xác
+准时|zhǔnshí|chuẩn thời
+仔细|zǐxì|tử tế
+自然|zìrán|tự nhiên
+总结|zǒngjié|tổng kết
+租|zū|tô
+组成|zǔchéng|tổ thành
+组织|zǔzhī|tổ chức
+嘴|zuǐ|chủy
+最好|zuìhǎo|tối hảo
+最后|zuìhòu|tối hậu
+尊重|zūnzhòng|tôn trọng
+作者|zuòzhě|tác giả
+座|zuò|tọa
+座位|zuòwèi|tọa vị
+做生意|zuò shēngyi|tố sinh ý
+唉|āi|ai
+爱护|àihù|ái hộ
+爱惜|àixī|ái tích
+爱心|àixīn|ái tâm
+安慰|ānwèi|an úy
+安装|ānzhuāng|an trang
+岸|àn|ngạn
+把握|bǎwò|bả ác
+摆|bǎi|bài
+班主任|bānzhǔrèn|ban chủ nhiệm
+办理|bànlǐ|biện lý
+傍晚|bàngwǎn|bàng vãn
+棒|bàng|bổng
+包裹|bāoguǒ|bao khỏa
+包含|bāohán|bao hàm
+包子|bāozi|bao tử
+薄|báo|bạc
+宝贝|bǎobèi|bảo bối
+宝贵|bǎoguì|bảo qúy
+保持|bǎochí|bảo trì
+保存|bǎocún|bảo tồn
+保留|bǎoliú|bảo lưu
+保险|bǎoxiǎn|bảo hiểm
+报告|bàogào|báo cáo
+悲观|bēiguān|bi quan
+背|bēi|bội
+背景|bèijǐng|bối cảnh
+被子|bèizi|bị tử
+本科|běnkē|bản khoa
+本领|běnlǐng|bản lãnh
+本质|běnzhì|bản chất
+比例|bǐlì|tỷ lệ
+比如|bǐrú|tỷ như
+彼此|bǐcǐ|bỉ thử
+必然|bìrán|tất nhiên
+必需|bìxū|tất nhu
+必要|bìyào|tất yếu
+毕竟|bìjìng|tất cánh
+避免|bìmiǎn|tị miễn
+编辑|biānjí|biên tập
+鞭炮|biānpào|tiên pháo
+便|biàn|tiện
+辩论|biànlùn|biện luận
+标点|biāodiǎn|tiêu điểm
+标志|biāozhì|tiêu chí
+表面|biǎomiàn|biểu diện
+表明|biǎomíng|biểu minh
+表情|biǎoqíng|biểu tình
+表现|biǎoxiàn|biểu hiện
+丙|bǐng|bính
+病毒|bìngdú|bệnh độc
+玻璃|bōli|pha ly
+脖子|bózi|bột tử
+博物馆|bówùguǎn|bác vật quán
+补充|bǔchōng|bổ sung
+不安|bù'ān|bất an
+不必|búbì|bất tất
+不得了|bùdéliǎo|bất đắc liễu
+不断|búduàn|bất đoạn
+不好意思|bù hǎoyìsi|bất hảo ý tư
+不见得|bújiànde|bất kiến đắc
+不免|bùmiǎn|bất miễn
+不耐烦|bú nàifán|bất nại phiền
+不然|bùrán|bất nhiên
+不如|bùrú|bất như
+不要紧|bú yàojǐn|bất yếu khẩn
+不足|bùzú|bất túc
+布|bù|bố
+步骤|bùzhòu|bộ sậu
+部门|bùmén|bộ môn
+财产|cáichǎn|tài sản
+采访|cǎifǎng|thái phỏng
+采取|cǎiqǔ|thái thủ
+彩虹|cǎihóng|thái hồng
+踩|cǎi|thải
+参考|cānkǎo|tham khảo
+参与|cānyù|tham dự
+餐厅|cāntīng|xan sảnh
+残疾|cánjí|tàn tật
+惭愧|cánkuì|tàm qúy
+操场|cāochǎng|thao trường
+操心|cāoxīn|thao tâm
+册|cè|sách
+厕所|cèsuǒ|xí sở
+测验|cèyàn|trắc nghiệm
+曾经|céngjīng|từng kinh
+叉子|chāzi|xoa tử
+插|chā|sáp
+差别|chābié|sai biệt
+拆|chāi|sách
+产品|chǎnpǐn|sản phẩm
+产生|chǎnshēng|sản sinh
+常识|chángshí|thường thức
+抄|chāo|sao
+朝|cháo|triều
+朝代|cháodài|triều đại
+吵架|chǎojià|sảo giá
+炒|chǎo|sao
+车库|chēkù|xa khố
+车厢|chēxiāng|xa sương
+彻底|chèdǐ|triệt để
+沉默|chénmò|trầm mặc
+趁|chèn|sấn
+称呼|chēnghu|xưng hô
+称赞|chēngzàn|xưng tán
+成分|chéngfèn|thành phận
+成果|chéngguǒ|thành quả
+成就|chéngjiù|thành tựu
+成立|chénglì|thành lập
+成语|chéngyǔ|thành ngữ
+成长|chéngzhǎng|thành trưởng
+承担|chéngdān|thừa đảm
+承认|chéngrèn|thừa nhận
+承受|chéngshòu|thừa thụ
+诚恳|chéngkěn|thành khẩn
+乘|chéng|thừa
+程度|chéngdù|trình độ
+程序|chéngxù|trình tự
+吃亏|chīkuī|cật khuy
+池子|chízi|trì tử
+持续|chíxù|trì tục
+尺子|chǐzi|xích tử
+翅膀|chìbǎng|sí bảng
+充电器|chōngdiànqì|sung điện khí
+充分|chōngfèn|sung phận
+充满|chōngmǎn|sung mãn
+冲|chōng|xung
+宠物|chǒngwù|sủng vật
+抽屉|chōuti|trừu thế
+抽象|chōuxiàng|trừu tượng
+丑|chǒu|sửu
+臭|chòu|xú
+出版|chūbǎn|xuất bản
+出口|chūkǒu|xuất khẩu
+出色|chūsè|xuất sắc
+出席|chūxí|xuất tịch
+初级|chūjí|sơ cấp
+除|chú|trừ
+除非|chúfēi|trừ phi
+除夕|chúxī|trừ tịch
+处理|chǔlǐ|xử lý
+传播|chuánbō|truyền bá
+传递|chuándì|truyền đệ
+传染|chuánrǎn|truyền nhiễm
+传说|chuánshuō|truyền thuyết
+传统|chuántǒng|truyền thống
+窗帘|chuānglián|song liêm
+闯|chuǎng|sấm
+创造|chuàngzào|sáng tạo
+吹|chuī|xuy
+辞职|cízhí|từ chức
+磁带|cídài|từ đới
+此外|cǐwài|thử ngoại
+次要|cìyào|thứ yếu
+刺激|cìjī|thứ kích
+匆忙|cōngmáng|thông mang
+从此|cóngcǐ|tòng thử
+从而|cóng'ér|tòng nhi
+从前|cóngqián|tòng tiền
+从事|cóngshì|tòng sự
+促进|cùjìn|xúc tiến
+促使|cùshǐ|xúc sử
+醋|cù|thố
+催|cuī|thôi
+存|cún|tồn
+存在|cúnzài|tồn tại
+措施|cuòshī|thố thi
+错误|cuòwù|thác ngộ
+达到|dádào|đạt đáo
+答应|dāying|đáp ưng
+打工|dǎgōng|đả công
+打交道|dǎ jiāodao|đả giao đạo
+打喷嚏|dǎ pēntì|đả phun xì
+打听|dǎting|đả thính
+打招呼|dǎ zhāohu|đả chiêu hô
+大方|dàfang|đại phương
+大象|dàxiàng|đại tượng
+大型|dàxíng|đại hình
+呆|dāi|ngai
+待遇|dàiyù|đãi ngộ
+贷款|dàikuǎn|thải khoản
+单纯|dānchún|đơn thuần
+单调|dāndiào|đơn điệu
+单独|dāndú|đơn độc
+单位|dānwèi|đơn vị
+单元|dānyuán|đơn nguyên
+担任|dānrèn|đảm nhiệm
+耽误|dānwu|đam ngộ
+胆小鬼|dǎnxiǎoguǐ|đảm tiểu qủy
+淡|dàn|đạm
+当代|dāngdài|đương đại
+挡|dǎng|đảng
+导演|dǎoyǎn|đạo diễn
+导致|dǎozhì|đạo trí
+岛|dǎo|đảo
+到达|dàodá|đáo đạt
+倒|dǎo|đảo
+倒霉|dǎoméi|đảo mốc
+道德|dàodé|đạo đức
+道理|dàoli|đạo lý
+地道|dìdao|địa đạo
+地理|dìlǐ|địa lý
+地区|dìqū|địa khu
+地毯|dìtǎn|địa thảm
+地位|dìwèi|địa vị
+地震|dìzhèn|địa chấn
+的确|díquè|đích xác
+登机牌|dēngjīpái|đăng cơ bài
+登记|dēngjì|đăng ký
+等待|děngdài|đẳng đãi
+等候|děnghòu|đẳng hậu
+等于|děngyú|đẳng ư
+滴|dī|tích
+敌人|dírén|địch nhân
+递|dì|đệ
+点头|diǎntóu|điểm đầu
+点心|diǎnxin|điểm tâm
+电池|diànchí|điện trì
+电台|diàntái|điện đài
+钓|diào|điếu
+调皮|tiáopí|điều bì
+调整|tiáozhěng|điều chỉnh
+丁|dīng|đinh
+顶|dǐng|đỉnh
+动画片|dònghuàpiàn|động họa phiến
+冻|dòng|đông
+洞|dòng|động
+豆腐|dòufu|đậu hủ
+逗|dòu|đậu
+独立|dúlì|độc lập
+独特|dútè|độc đặc
+度过|dùguò|độ quá
+短信|duǎnxìn|đoản tín
+堆|duī|đồi
+对比|duìbǐ|đối tỷ
+对待|duìdài|đối đãi
+对方|duìfāng|đối phương
+对手|duìshǒu|đối thủ
+对象|duìxiàng|đối tượng
+对于|duìyú|đối ư
+吨|dūn|đốn
+蹲|dūn|tồn
+多亏|duōkuī|đa khuy
+多余|duōyú|đa dư
+躲藏|duǒcáng|đóa tàng
+恶劣|èliè|ác liệt
+发表|fābiǎo|phát biểu
+发愁|fāchóu|phát sầu
+发达|fādá|phát đạt
+发抖|fādǒu|phát đẩu
+发挥|fāhuī|phát huy
+发明|fāmíng|phát minh
+发票|fāpiào|phát phiếu
+发言|fāyán|phát ngôn
+罚款|fákuǎn|phạt khoản
+法院|fǎyuàn|pháp viện
+翻|fān|phiên
+凡是|fánshì|phàm thị
+繁荣|fánróng|phồn vinh
+反而|fǎn'ér|phản nhi
+反复|fǎnfù|phản phục
+反应|fǎnyìng|phản ứng
+反正|fǎnzhèng|phản chính
+方|fāng|phương
+方案|fāng'àn|phương án
+方式|fāngshì|phương thức
+妨碍|fáng'ài|phương ngại
+房东|fángdōng|phòng đông
+仿佛|fǎngfú|phảng phất
+放松|fàngsōng|phóng tùng
+非|fēi|phi
+肥皂|féizào|phì tạo
+废话|fèihuà|phế thoại
+肺|fèi|phế
+费用|fèiyòng|phí dụng
+分别|fēnbié|phân biệt
+分布|fēnbù|phân bố
+分配|fēnpèi|phân phối
+分析|fēnxī|phân tích
+纷纷|fēnfēn|phân phân
+奋斗|fèndòu|phấn đấu
+愤怒|fènnù|phẫn nộ
+风格|fēnggé|phong cách
+风俗|fēngsú|phong tục
+风险|fēngxiǎn|phong hiểm
+疯狂|fēngkuáng|phong cuồng
+讽刺|fěngcì|phúng thứ
+否定|fǒudìng|phủ định
+否认|fǒurèn|phủ nhận
+扶|fú|phù
+服从|fúcóng|phục tòng
+服装|fúzhuāng|phục trang
+幅|fú|bức
+辅导|fǔdǎo|phụ đạo
+付款|fùkuǎn|phó khoản
+妇女|fùnǚ|phụ nữ
+复制|fùzhì|phức chế
+改革|gǎigé|cải cách
+改进|gǎijìn|cải tiến
+改善|gǎishàn|cải thiện
+改正|gǎizhèng|cải chính
+盖|gài|cái
+概括|gàikuò|khái quát
+概念|gàiniàn|khái niệm
+赶紧|gǎnjǐn|cản khẩn
+赶快|gǎnkuài|cản khoái
+感激|gǎnjī|cảm kích
+感受|gǎnshòu|cảm thụ
+感想|gǎnxiǎng|cảm tưởng
+干脆|gāncuì|can thúy
+干活儿|gàn huór|cán hoạt
+钢铁|gāngtiě|cương thiết
+高档|gāodàng|cao đáng
+高速|gāosù|cao tốc
+搞|gǎo|cảo
+告别|gàobié|cáo biệt
+胳膊|gēbo|cách bác
+鸽子|gēzi|cáp tử
+革命|gémìng|cách mệnh
+格外|géwài|cách ngoại
+隔壁|gébì|cách bích
+个别|gèbié|cá biệt
+个人|gèrén|cá nhân
+个性|gèxìng|cá tính
+各自|gèzì|các tự
+根|gēn|căn
+根本|gēnběn|căn bản
+更加|gèngjiā|cánh gia
+工厂|gōngchǎng|công xưởng
+工程师|gōngchéngshī|công trình sư
+工人|gōngrén|công nhân
+工业|gōngyè|công nghiệp
+公布|gōngbù|công bố
+公开|gōngkāi|công khai
+公平|gōngpíng|công bình
+公寓|gōngyù|công ngụ
+公元|gōngyuán|công nguyên
+公主|gōngzhǔ|công chủ
+功夫|gōngfu|công phu
+功能|gōngnéng|công năng
+贡献|gòngxiàn|cống hiến
+沟通|gōutōng|câu thông
+构成|gòuchéng|cấu thành
+姑姑|gūgu|cô cô
+姑娘|gūniang|cô nương
+古代|gǔdài|cổ đại
+古典|gǔdiǎn|cổ điển
+古老|gǔlǎo|cổ lão
+股票|gǔpiào|cổ phiếu
+骨头|gǔtou|cốt đầu
+鼓舞|gǔwǔ|cổ vũ
+固定|gùdìng|cố định
+固体|gùtǐ|cố thể
+雇佣|gùyōng|cố dung
+挂号|guàhào|quải hiệu
+乖|guāi|quai
+拐弯|guǎiwān|quải loan
+怪不得|guàibude|quái bất đắc
+关闭|guānbì|quan bế
+关怀|guānhuái|quan hoài
+观察|guānchá|quan sát
+观点|guāndiǎn|quan điểm
+观念|guānniàn|quan niệm
+官|guān|quan
+冠军|guànjūn|quán quân
+管子|guǎnzi|quản tử
+罐头|guàntou|quán đầu
+光滑|guānghuá|quang hoạt
+光临|guānglín|quang lâm
+光明|guāngmíng|quang minh
+光盘|guāngpán|quang bàn
+光荣|guāngróng|quang vinh
+广场|guǎngchǎng|quảng trường
+广大|guǎngdà|quảng đại
+广泛|guǎngfàn|quảng phiếm
+规矩|guīju|quy củ
+规律|guīlǜ|quy luật
+规模|guīmó|quy mô
+规则|guīzé|quy tắc
+柜台|guìtái|qũy đài
+滚|gǔn|cổn
+锅|guō|oa
+国籍|guójí|quốc tịch
+国庆节|Guóqìng Jié|quốc khánh tiết
+果实|guǒshí|quả thực
+过分|guòfèn|quá phận
+过敏|guòmǐn|quá mẫn
+过期|guòqī|quá kỳ
+哈|hā|ha
+海关|hǎiguān|hải quan
+海鲜|hǎixiān|hải tiên
+喊|hǎn|hảm
+豪华|háohuá|hào hoa
+好奇|hàoqí|hiếu kỳ
+合法|héfǎ|hợp pháp
+合理|hélǐ|hợp lý
+合同|hétong|hợp đồng
+合影|héyǐng|hợp ảnh
+合作|hézuò|hợp tác
+何必|hébì|hà tất
+何况|hékuàng|hà huống
+和平|hépíng|hòa bình
+核心|héxīn|hạch tâm
+恨|hèn|hận
+横|héng|hoành
+后果|hòuguǒ|hậu quả
+呼吸|hūxī|hô hấp
+忽视|hūshì|hốt thị
+胡说|húshuō|hồ thuyết
+胡同|hútòng|hồ đồng
+胡须|húxū|hồ tu
+壶|hú|hồ
+蝴蝶|húdié|hồ điệp
+糊涂|hútu|hồ đồ
+花生|huāshēng|hoa sinh
+华裔|huáyì|hoa duệ
+滑冰|huábīng|hoạt băng
+化学|huàxué|hóa học
+划船|huáchuán|hoa thuyền
+话题|huàtí|thoại đề
+怀念|huáiniàn|hoài niệm
+缓解|huǎnjiě|hoãn giải
+幻想|huànxiǎng|huyễn tưởng
+慌张|huāngzhāng|hoảng trương
+皇帝|huángdì|hoàng đế
+皇后|huánghòu|hoàng hậu
+黄瓜|huángguā|hoàng qua
+黄金|huángjīn|hoàng kim
+灰|huī|hôi
+灰尘|huīchén|hôi trần
+灰心|huīxīn|hôi tâm
+恢复|huīfù|khôi phục
+挥|huī|huy
+汇率|huìlǜ|hối suất
+会计|kuàijì|cối kế
+婚礼|hūnlǐ|hôn lễ
+婚姻|hūnyīn|hôn nhân
+活跃|huóyuè|hoạt dược
+火柴|huǒchái|hỏa sài
+伙伴|huǒbàn|hỏa bạn
+机器|jīqì|cơ khí
+肌肉|jīròu|cơ nhục
+基本|jīběn|cơ bản
+激烈|jīliè|kích liệt
+及格|jígé|cập cách
+急忙|jímáng|cấp mang
+集体|jítǐ|tập thể
+集中|jízhōng|tập trung
+计算|jìsuàn|kế toán
+记录|jìlù|ký lục
+记忆|jìyì|ký ức
+纪录|jìlù|kỷ lục
+纪律|jìlǜ|kỷ luật
+纪念|jìniàn|kỷ niệm
+寂寞|jìmò|tịch mịch
+夹子|jiāzi|giáp tử
+家庭|jiātíng|gia đình
+家务|jiāwù|gia vụ
+家乡|jiāxiāng|gia hương
+嘉宾|jiābīn|gia tân
+甲|jiǎ|giáp
+假如|jiǎrú|giả như
+假装|jiǎzhuāng|giả trang
+价值|jiàzhí|giá trị
+驾驶|jiàshǐ|giá sử
+嫁|jià|giá
+尖锐|jiānruì|tiêm nhuệ
+坚决|jiānjué|kiên quyết
+坚强|jiānqiáng|kiên cường
+肩膀|jiānbǎng|kiên bảng
+艰巨|jiānjù|gian cự
+艰苦|jiānkǔ|gian khổ
+煎|jiān|chiên
+捡|jiǎn|kiểm
+剪刀|jiǎndāo|tiễn đao
+简历|jiǎnlì|giản lịch
+简直|jiǎnzhí|giản trực
+建立|jiànlì|kiến lập
+建设|jiànshè|kiến thiết
+建议|jiànyì|kiến nghị
+建筑|jiànzhù|kiến trúc
+健身房|jiànshēnfáng|kiện thân phòng
+键盘|jiànpán|kiện bàn
+讲究|jiǎngjiu|giảng cứu
+讲座|jiǎngzuò|giảng tọa
+降落|jiàngluò|giáng lạc
+酱油|jiàngyóu|tương du
+交换|jiāohuàn|giao hoán
+交际|jiāojì|giao tế
+郊区|jiāoqū|giao khu
+浇|jiāo|kiêu
+胶水|jiāoshuǐ|giao thủy
+角度|jiǎodù|giác độ
+角色|juésè|giác sắc
+狡猾|jiǎohuá|giảo hoạt
+教材|jiàocái|giáo tài
+教练|jiàoliàn|giáo luyện
+教训|jiàoxun|giáo huấn
+阶段|jiēduàn|giai đoạn
+接触|jiēchù|tiếp xúc
+接待|jiēdài|tiếp đãi
+接近|jiējìn|tiếp cận
+接着|jiēzhe|tiếp trước
+节|jié|tiết
+节省|jiéshěng|tiết tỉnh
+结构|jiégòu|kết cấu
+结合|jiéhé|kết hợp
+结论|jiélùn|kết luận
+结实|jiēshi|kết thực
+结账|jiézhàng|kết trướng
+解放|jiěfàng|giải phóng
+解说员|jiěshuōyuán|giải thuyết viên
+戒烟|jièyān|giới yên
+戒指|jièzhi|giới chỉ
+届|jiè|giới
+借口|jièkǒu|tá khẩu
+金属|jīnshǔ|kim thuộc
+尽力|jìnlì|tận lực
+尽量|jǐnliàng|tận lượng
+紧|jǐn|khẩn
+紧急|jǐnjí|khẩn cấp
+谨慎|jǐnshèn|cẩn thận
+近代|jìndài|cận đại
+进步|jìnbù|tiến bộ
+进口|jìnkǒu|tiến khẩu
+经典|jīngdiǎn|kinh điển
+经营|jīngyíng|kinh doanh
+精力|jīnglì|tinh lực
+景色|jǐngsè|cảnh sắc
+敬爱|jìng'ài|kính ái
+酒吧|jiǔbā|tửu ba
+救|jiù|cứu
+救护车|jiùhùchē|cứu hộ xa
+舅舅|jiùjiu|cữu cữu
+居然|jūrán|cư nhiên
+桔子|júzi|quất tử
+举|jǔ|cử
+巨大|jùdà|cự đại
+具备|jùbèi|cụ bị
+具体|jùtǐ|cụ thể
+俱乐部|jùlèbù|câu lạc bộ
+据说|jùshuō|cứ thuyết
+聚会|jùhuì|tụ hội
+捐|juān|quyên
+卷|juǎn|quyển
+决赛|juésài|quyết tái
+决心|juéxīn|quyết tâm
+绝对|juéduì|tuyệt đối
+军事|jūnshì|quân sự
+均匀|jūnyún|quân quân
+卡车|kǎchē|tạp xa
+开发|kāifā|khai phát
+开放|kāifàng|khai phóng
+开幕式|kāimùshì|khai mạc thức
+开心|kāixīn|khai tâm
+砍|kǎn|khảm
+看不起|kànbuqǐ|khán bất khởi
+看来|kànlái|khán lai
+抗议|kàngyì|kháng nghị
+烤鸭|kǎoyā|khảo áp
+颗|kē|khoa
+可见|kějiàn|khả kiến
+可靠|kěkào|khả kháo
+可怕|kěpà|khả phạ
+克|kè|khắc
+克服|kèfú|khắc phục
+刻苦|kèkǔ|khắc khổ
+客观|kèguān|khách quan
+客厅|kètīng|khách sảnh
+课程|kèchéng|khóa trình
+空间|kōngjiān|không gian
+空闲|kòngxián|khống nhàn
+恐怖|kǒngbù|khủng bố
+控制|kòngzhì|khống chế
+口味|kǒuwèi|khẩu vị
+夸|kuā|khoa
+矿泉水|kuàngquánshuǐ|khoáng tuyền thủy
+蜡烛|làzhú|lạp chúc
+辣椒|làjiāo|lạt tiêu
+来自|láizì|lai tự
+拦|lán|lan
+烂|làn|lạn
+狼|láng|lang
+劳动|láodòng|lao động
+劳驾|láojià|lao giá
+老百姓|lǎobǎixìng|lão bách tính
+老板|lǎobǎn|lão bản
+老实|lǎoshi|lão thực
+老鼠|lǎoshǔ|lão thử
+姥姥|lǎolao|lão lão
+乐观|lèguān|lạc quan
+了不起|liǎobuqǐ|liễu bất khởi
+雷|léi|lôi
+类|lèi|loại
+厘米|límǐ|ly mễ
+离婚|líhūn|ly hôn
+梨|lí|lê
+礼拜天|lǐbàitiān|lễ bái thiên
+理论|lǐlùn|lý luận
+理由|lǐyóu|lý do
+力量|lìliang|lực lượng
+立方|lìfāng|lập phương
+立即|lìjí|lập tức
+立刻|lìkè|lập khắc
+利润|lìrùn|lợi nhuận
+利息|lìxī|lợi tức
+利益|lìyì|lợi ích
+利用|lìyòng|lợi dụng
+粒|lì|lạp
+连忙|liánmáng|liên mang
+连续剧|liánxùjù|liên tục kịch
+联合|liánhé|liên hợp
+恋爱|liàn'ài|luyến ái
+良好|liánghǎo|lương hảo
+粮食|liángshi|lương thực
+临时|línshí|lâm thời
+灵活|línghuó|linh hoạt
+铃|líng|linh
+零件|língjiàn|linh kiện
+零钱|língqián|linh tiền
+零食|língshí|linh thực
+领导|lǐngdǎo|lãnh đạo
+领域|lǐngyù|lãnh vực
+浏览|liúlǎn|lưu lãm
+流传|liúchuán|lưu truyền
+龙|lóng|long
+漏|lòu|lậu
+陆地|lùdì|lục địa
+陆续|lùxù|lục tục
+录取|lùqǔ|lục thủ
+录音|lùyīn|lục âm
+露|lù|lộ
+轮流|lúnliú|luân lưu
+论文|lùnwén|luận văn
+逻辑|luójí|la tập
+落后|luòhòu|lạc hậu
+骂|mà|mạ
+麦克风|màikèfēng|mạch khắc phong
+馒头|mántou|man đầu
+满足|mǎnzú|mãn túc
+毛|máo|mao
+毛病|máobìng|mao bệnh
+矛盾|máodùn|mâu thuẫn
+冒险|màoxiǎn|mạo hiểm
+贸易|màoyì|mậu dịch
+眉毛|méimao|mi mao
+煤炭|méitàn|môi thán
+美术|měishù|mỹ thuật
+魅力|mèilì|mị lực
+迷路|mílù|mê lộ
+谜语|míyǔ|mê ngữ
+秘密|mìmì|bí mật
+秘书|mìshū|bí thư
+密切|mìqiè|mật thiết
+蜜蜂|mìfēng|mật phong
+棉花|miánhua|miên hoa
+面对|miànduì|diện đối
+面积|miànjī|diện tích
+面临|miànlín|diện lâm
+苗条|miáotiao|miêu điều
+描写|miáoxiě|miêu tả
+秒|miǎo|miểu
+民主|mínzhǔ|dân chủ
+名牌|míngpái|danh bài
+名片|míngpiàn|danh phiến
+名胜|míngshèng|danh thắng
+明确|míngquè|minh xác
+明显|míngxiǎn|minh hiển
+明信片|míngxìnpiàn|minh tín phiến
+明星|míngxīng|minh tinh
+命令|mìnglìng|mệnh lệnh
+命运|mìngyùn|mệnh vận
+摸|mō|mô
+模仿|mófǎng|mô phỏng
+模糊|móhu|mô hồ
+摩托车|mótuōchē|ma thác xa
+陌生|mòshēng|mạch sinh
+某|mǒu|mỗ
+木头|mùtou|mộc đầu
+目标|mùbiāo|mục tiêu
+目录|mùlù|mục lục
+目前|mùqián|mục tiền
+哪怕|nǎpà|nả phạ
+难怪|nánguài|nan quái
+难看|nánkàn|nan khán
+脑袋|nǎodai|não đại
+内科|nèikē|nội khoa
+嫩|nèn|nộn
+能干|nénggàn|năng cán
+能源|néngyuán|năng nguyên
+年代|niándài|niên đại
+年纪|niánjì|niên kỷ
+念|niàn|niệm
+宁可|nìngkě|ninh khả
+牛仔裤|niúzǎikù|ngưu tể khố
+农民|nóngmín|nông dân
+农业|nóngyè|nông nghiệp
+浓|nóng|nồng
+女士|nǚshì|nữ sĩ
+偶然|ǒurán|ngẫu nhiên
+拍|pāi|phách
+排队|páiduì|bài đội
+排球|páiqiú|bài cầu
+派|pài|phái
+盼望|pànwàng|phán vọng
+培养|péiyǎng|bồi dưỡng
+赔偿|péicháng|bồi thường
+佩服|pèifú|bội phục
+配合|pèihé|phối hợp
+盆|pén|bồn
+碰见|pèngjiàn|bính kiến
+批|pī|phê
+批准|pīzhǔn|phê chuẩn
+披|pī|phi
+皮鞋|píxié|bì hài
+疲劳|píláo|bì lao
+匹|pǐ|thất
+片|piàn|phiến
+片面|piànmiàn|phiến diện
+飘|piāo|phiêu
+频道|píndào|tần đạo
+品种|pǐnzhǒng|phẩm chủng
+平|píng|bình
+平常|píngcháng|bình thường
+平等|píngděng|bình đẳng
+平方|píngfāng|bình phương
+平衡|pínghéng|bình hành
+平静|píngjìng|bình tĩnh
+平均|píngjūn|bình quân
+评价|píngjià|bình giá
+凭|píng|bằng
+迫切|pòqiè|bách thiết
+破产|pòchǎn|phá sản
+破坏|pòhuài|phá hoại
+朴素|pǔsù|phác tố
+期待|qīdài|kỳ đãi
+期间|qījiān|kỳ gian
+其余|qíyú|kỳ dư
+奇迹|qíjì|kỳ tích
+企图|qǐtú|xí đồ
+企业|qǐyè|xí nghiệp
+启发|qǐfā|khởi phát
+气氛|qìfēn|khí phân
+汽油|qìyóu|khí du
+牵|qiān|khiên
+谦虚|qiānxū|khiêm hư
+签字|qiānzì|thiêm tự
+前途|qiántú|tiền đồ
+浅|qiǎn|thiển
+欠|qiàn|khiếm
+枪|qiāng|thương
+强调|qiángdiào|cường điệu
+强烈|qiángliè|cường liệt
+抢|qiǎng|thưởng
+悄悄|qiāoqiāo|tiễu tiễu
+瞧|qiáo|tiều
+巧妙|qiǎomiào|xảo diệu
+切|qiē|thiết
+亲爱|qīn'ài|thân ái
+亲切|qīnqiè|thân thiết
+亲自|qīnzì|thân tự
+侵略|qīnlüè|xâm lược
+勤奋|qínfèn|cần phấn
+勤劳|qínláo|cần lao
+青|qīng|thanh
+青春|qīngchūn|thanh xuân
+青少年|qīngshàonián|thanh thiếu niên
+轻视|qīngshì|khinh thị
+清淡|qīngdàn|thanh đạm
+情景|qíngjǐng|tình cảnh
+情绪|qíngxù|tình tự
+请求|qǐngqiú|thỉnh cầu
+庆祝|qìngzhù|khánh chúc
+球迷|qiúmí|cầu mê
+趋势|qūshì|xu thế
+取消|qǔxiāo|thủ tiêu
+娶|qǔ|thú
+去世|qùshì|khứ thế
+圈|quān|khuyên
+全面|quánmiàn|toàn diện
+权力|quánlì|quyền lực
+权利|quánlì|quyền lợi
+劝|quàn|khuyến
+缺乏|quēfá|khuyết phạp
+确定|quèdìng|xác định
+确认|quèrèn|xác nhận
+燃烧|ránshāo|nhiên thiêu
+嚷|rǎng|nhượng
+绕|rào|nhiễu
+热爱|rè'ài|nhiệt ái
+热烈|rèliè|nhiệt liệt
+热心|rèxīn|nhiệt tâm
+人才|réncái|nhân tài
+人口|rénkǒu|nhân khẩu
+人类|rénlèi|nhân loại
+人生|rénshēng|nhân sinh
+人事|rénshì|nhân sự
+人物|rénwù|nhân vật
+人员|rényuán|nhân viên
+忍不住|rěnbuzhù|nhẫn bất trú
+日常|rìcháng|nhật thường
+日程|rìchéng|nhật trình
+日历|rìlì|nhật lịch
+日期|rìqī|nhật kỳ
+日用品|rìyòngpǐn|nhật dụng phẩm
+荣幸|róngxìng|vinh hạnh
+荣誉|róngyù|vinh dự
+融化|rónghuà|dung hóa
+如何|rúhé|như hà
+如今|rújīn|như kim
+软件|ruǎnjiàn|nhuyễn kiện
+弱|ruò|nhược
+洒|sǎ|sái
+嗓子|sǎngzi|tảng tử
+杀|shā|sát
+沙漠|shāmò|sa mạc
+沙滩|shātān|sa than
+傻|shǎ|xọa
+晒|shài|sái
+删除|shānchú|san trừ
+闪电|shǎndiàn|thiểm điện
+扇子|shànzi|phiến tử
+善良|shànliáng|thiện lương
+善于|shànyú|thiện ư
+商品|shāngpǐn|thương phẩm
+商业|shāngyè|thương nghiệp
+上当|shàngdàng|thượng đáng
+勺子|sháozi|thược tử
+舌头|shétou|thiệt đầu
+蛇|shé|xà
+舍不得|shěbude|xả bất đắc
+设备|shèbèi|thiết bị
+设计|shèjì|thiết kế
+设施|shèshī|thiết thi
+射击|shèjī|xạ kích
+摄影|shèyǐng|nhiếp ảnh
+伸|shēn|thân
+身材|shēncái|thân tài
+身份|shēnfèn|thân phần
+深刻|shēnkè|thâm khắc
+神话|shénhuà|thần thoại
+神经|shénjīng|thần kinh
+神秘|shénmì|thần bí
+升|shēng|thăng
+生产|shēngchǎn|sinh sản
+生动|shēngdòng|sinh động
+声调|shēngdiào|thanh điệu
+绳子|shéngzi|thằng tử
+省略|shěnglüè|tỉnh lược
+胜利|shènglì|thắng lợi
+失眠|shīmián|thất miên
+失去|shīqù|thất khứ
+失业|shīyè|thất nghiệp
+诗|shī|thi
+石头|shítou|thạch đầu
+时代|shídài|thời đại
+时刻|shíkè|thời khắc
+时髦|shímáo|thời mao
+时期|shíqī|thời kỳ
+时尚|shíshàng|thời thượng
+实话|shíhuà|thực thoại
+实践|shíjiàn|thực tiễn
+实习|shíxí|thực tập
+实现|shíxiàn|thực hiện
+实行|shíxíng|thực hành
+实验|shíyàn|thực nghiệm
+实用|shíyòng|thực dụng
+食物|shíwù|thực vật
+使劲儿|shǐjìnr|sử kình
+始终|shǐzhōng|thủy chung
+士兵|shìbīng|sĩ binh
+似的|shìde|tự đích
+似乎|sìhū|tự hồ
+事实|shìshí|sự thực
+事物|shìwù|sự vật
+事先|shìxiān|sự tiên
+试卷|shìjuàn|thí quyển
+是否|shìfǒu|thị phủ
+收获|shōuhuò|thu hoạch
+收据|shōujù|thu cứ
+手工|shǒugōng|thủ công
+手术|shǒushù|thủ thuật
+手套|shǒutào|thủ sáo
+手续|shǒuxù|thủ tục
+手指|shǒuzhǐ|thủ chỉ
+寿命|shòumìng|thọ mệnh
+受伤|shòushāng|thụ thương
+书架|shūjià|thư giá
+梳子|shūzi|sơ tử
+舒适|shūshì|thư thích
+输入|shūrù|thâu nhập
+蔬菜|shūcài|sơ thái
+熟练|shúliàn|thục luyện
+属于|shǔyú|thuộc ư
+鼠标|shǔbiāo|thử tiêu
+数据|shùjù|số cứ
+数码|shùmǎ|số mã
+摔|shuāi|suất
+甩|shuǎi|súy
+双方|shuāngfāng|song phương
+税|shuì|thuế
+说不定|shuōbudìng|thuyết bất định
+说服|shuōfú|thuyết phục
+丝绸|sīchóu|tơ trù
+丝毫|sīháo|tơ hào
+私人|sīrén|tư nhân
+思考|sīkǎo|tư khảo
+思想|sīxiǎng|tư tưởng
+撕|sī|tê
+寺庙|sìmiào|tự miếu
+宿舍|sùshè|túc xá
+随时|suíshí|tùy thời
+碎|suì|toái
+损失|sǔnshī|tổn thất
+缩短|suōduǎn|súc đoản
+缩小|suōxiǎo|súc tiểu
+所|suǒ|sở
+所谓|suǒwèi|sở vị
+锁|suǒ|tỏa
+塔|tǎ|tháp
+台阶|táijiē|đài giai
+太极拳|tàijíquán|thái cực quyền
+太太|tàitai|thái thái
+谈判|tánpàn|đàm phán
+坦率|tǎnshuài|thản suất
+烫|tàng|năng
+逃|táo|đào
+逃避|táobì|đào tị
+桃|táo|đào
+套|tào|sáo
+特殊|tèshū|đặc thù
+特意|tèyì|đặc ý
+特征|tèzhēng|đặc trưng
+疼爱|téng'ài|đông ái
+提|tí|đề
+提倡|tíchàng|đề xướng
+提纲|tígāng|đề cương
+提问|tíwèn|đề vấn
+题目|tímù|đề mục
+体会|tǐhuì|thể hội
+体积|tǐjī|thể tích
+体贴|tǐtiē|thể thiếp
+体现|tǐxiàn|thể hiện
+体验|tǐyàn|thể nghiệm
+天空|tiānkōng|thiên không
+天真|tiānzhēn|thiên chân
+田野|tiányě|điền dã
+挑战|tiǎozhàn|khiêu chiến
+通常|tōngcháng|thông thường
+通讯|tōngxùn|thông tấn
+同时|tóngshí|đồng thời
+铜|tóng|đồng
+统一|tǒngyī|thống nhất
+统治|tǒngzhì|thống trị
+痛苦|tòngkǔ|thống khổ
+痛快|tòngkuai|thống khoái
+投资|tóuzī|đầu tư
+透明|tòumíng|thấu minh
+突出|tūchū|đột xuất
+土地|tǔdì|thổ địa
+土豆|tǔdòu|thổ đậu
+吐|tǔ|thổ
+兔子|tùzi|thỏ tử
+团|tuán|đoàn
+推辞|tuīcí|suy từ
+推广|tuīguǎng|suy quảng
+推荐|tuījiàn|suy tiến
+退|tuì|thoái
+退步|tuìbù|thoái bộ
+退休|tuìxiū|thoái hưu
+歪|wāi|oai
+外交|wàijiāo|ngoại giao
+弯|wān|loan
+完美|wánměi|hoàn mỹ
+完善|wánshàn|hoàn thiện
+完整|wánzhěng|hoàn chỉnh
+玩具|wánjù|ngoạn cụ
+万一|wànyī|vạn nhất
+王子|wángzǐ|vương tử
+往返|wǎngfǎn|vãng phản
+危害|wēihài|nguy hại
+威胁|wēixié|uy hiếp
+微笑|wēixiào|vi tiếu
+围巾|wéijīn|vi cân
+围绕|wéirào|vi nhiễu
+违反|wéifǎn|vi phản
+唯一|wéiyī|duy nhất
+维护|wéihù|duy hộ
+伟大|wěidà|vĩ đại
+尾巴|wěiba|vĩ ba
+委屈|wěiqu|ủy khuất
+委托|wěituō|ủy thác
+卫生间|wèishēngjiān|vệ sinh gian
+未必|wèibì|vị tất
+未来|wèilái|vị lai
+位置|wèizhi|vị trí
+胃|wèi|vị
+温暖|wēnnuǎn|ôn noãn
+温柔|wēnróu|ôn nhu
+文件|wénjiàn|văn kiện
+文具|wénjù|văn cụ
+文明|wénmíng|văn minh
+文学|wénxué|văn học
+闻|wén|văn
+吻|wěn|vẫn
+稳定|wěndìng|ổn định
+问候|wènhòu|vấn hậu
+卧室|wòshì|ngọa thất
+屋子|wūzi|ốc tử
+无奈|wúnài|vô nại
+无数|wúshù|vô số
+武器|wǔqì|võ khí
+武术|wǔshù|võ thuật
+物理|wùlǐ|vật lý
+物质|wùzhì|vật chất
+雾|wù|vụ
+吸收|xīshōu|hấp thu
+戏剧|xìjù|hí kịch
+系|xì|hệ
+系领带|jì lǐngdài|hệ lãnh đới
+系统|xìtǒng|hệ thống
+细节|xìjié|tế tiết
+瞎|xiā|hạt
+下载|xiàzǎi|hạ tải
+吓|xià|hách
+鲜艳|xiānyàn|tiên diễm
+显得|xiǎnde|hiển đắc
+显然|xiǎnrán|hiển nhiên
+显示|xiǎnshì|hiển thị
+县|xiàn|huyện
+现金|xiànjīn|hiện kim
+现实|xiànshí|hiện thực
+现象|xiànxiàng|hiện tượng
+相处|xiāngchǔ|tương xử
+相当|xiāngdāng|tương đương
+相对|xiāngduì|tương đối
+相关|xiāngguān|tương quan
+相似|xiāngsì|tương tự
+享受|xiǎngshòu|hưởng thụ
+想念|xiǎngniàn|tưởng niệm
+想象|xiǎngxiàng|tưởng tượng
+项|xiàng|hạng
+项链|xiàngliàn|hạng liên
+项目|xiàngmù|hạng mục
+象棋|xiàngqí|tượng kỳ
+象征|xiàngzhēng|tượng trưng
+橡皮|xiàngpí|tượng bì
+消费|xiāofèi|tiêu phí
+消化|xiāohuà|tiêu hóa
+消灭|xiāomiè|tiêu diệt
+消失|xiāoshī|tiêu thất
+销售|xiāoshòu|tiêu thụ
+小吃|xiǎochī|tiểu cật
+小伙子|xiǎohuǒzi|tiểu hỏa tử
+小麦|xiǎomài|tiểu mạch
+小气|xiǎoqi|tiểu khí
+小偷|xiǎotōu|tiểu thâu
+孝顺|xiàoshùn|hiếu thuận
+效率|xiàolǜ|hiệu suất
+歇|xiē|hiết
+协调|xiétiáo|hiệp điều
+斜|xié|tà
+心理|xīnlǐ|tâm lý
+心脏|xīnzàng|tâm tạng
+欣赏|xīnshǎng|hân thưởng
+信封|xìnfēng|tín phong
+信号|xìnhào|tín hiệu
+信息|xìnxī|tín tức
+行动|xíngdòng|hành động
+行人|xíngrén|hành nhân
+行为|xíngwéi|hành vi
+行业|hángyè|hàng nghiệp
+形成|xíngchéng|hình thành
+形容|xíngróng|hình dung
+形式|xíngshì|hình thức
+形势|xíngshì|hình thế
+形象|xíngxiàng|hình tượng
+形状|xíngzhuàng|hình trạng
+幸亏|xìngkuī|hạnh khuy
+幸运|xìngyùn|hạnh vận
+性质|xìngzhì|tính chất
+兄弟|xiōngdì|huynh đệ
+胸|xiōng|hung
+雄伟|xióngwěi|hùng vĩ
+休闲|xiūxián|hưu nhàn
+修改|xiūgǎi|tu cải
+虚心|xūxīn|hư tâm
+叙述|xùshù|tự thuật
+宣布|xuānbù|tuyên bố
+宣传|xuānchuán|tuyên truyền
+选举|xuǎnjǔ|tuyển cử
+学期|xuéqī|học kỳ
+学术|xuéshù|học thuật
+学问|xuéwen|học vấn
+寻找|xúnzhǎo|tầm trảo
+询问|xúnwèn|tuân vấn
+迅速|xùnsù|tấn tốc
+训练|xùnliàn|huấn luyện
+延长|yáncháng|diên trường
+严肃|yánsù|nghiêm túc
+宴会|yànhuì|yến hội
+阳台|yángtái|dương đài
+痒|yǎng|dưỡng
+样式|yàngshì|dạng thức
+腰|yāo|yêu
+摇|yáo|dao
+咬|yǎo|giảo
+要不|yàobù|yếu bất
+要是|yàoshi|yếu thị
+业务|yèwù|nghiệp vụ
+业余|yèyú|nghiệp dư
+夜|yè|dạ
+液体|yètǐ|dịch thể
+一辈子|yíbèizi|nhất bối tử
+一旦|yídàn|nhất đán
+一路|yílù|nhất lộ
+一致|yízhì|nhất trí
+依然|yīrán|y nhiên
+移动|yídòng|di động
+移民|yímín|di dân
+遗憾|yíhàn|di hám
+疑问|yíwèn|nghi vấn
+乙|yǐ|ất
+以及|yǐjí|dĩ cập
+以来|yǐlái|dĩ lai
+义务|yìwù|nghĩa vụ
+议论|yìlùn|nghị luận
+意外|yìwài|ý ngoại
+意义|yìyì|ý nghĩa
+因而|yīn'ér|nhân nhi
+因素|yīnsù|nhân tố
+银|yín|ngân
+应付|yìngfu|ứng phó
+应聘|yìngpìn|ứng sính
+应用|yìngyòng|ứng dụng
+英俊|yīngjùn|anh tuấn
+英雄|yīngxióng|anh hùng
+迎接|yíngjiē|nghênh tiếp
+营养|yíngyǎng|doanh dưỡng
+营业|yíngyè|doanh nghiệp
+影子|yǐngzi|ảnh tử
+硬币|yìngbì|ngạnh tệ
+硬件|yìngjiàn|ngạnh kiện
+拥抱|yōngbào|ủng bão
+拥挤|yōngjǐ|ủng tễ
+勇气|yǒngqì|dũng khí
+用途|yòngtú|dụng đồ
+优惠|yōuhuì|ưu huệ
+优美|yōuměi|ưu mỹ
+优势|yōushì|ưu thế
+悠久|yōujiǔ|du cửu
+犹豫|yóuyù|do dự
+邮局|yóujú|bưu cục
+油炸|yóuzhá|du trác
+游览|yóulǎn|du lãm
+有利|yǒulì|hữu lợi
+幼儿园|yòu'éryuán|ấu nhi viên
+娱乐|yúlè|ngu lạc
+与其|yǔqí|dữ kỳ
+宇宙|yǔzhòu|vũ trụ
+语气|yǔqì|ngữ khí
+玉米|yùmǐ|ngọc mễ
+预报|yùbào|dự báo
+预订|yùdìng|dự đính
+预防|yùfáng|dự phòng
+元旦|Yuándàn|nguyên đán
+原料|yuánliào|nguyên liệu
+原则|yuánzé|nguyên tắc
+缘故|yuángù|duyên cố
+愿望|yuànwàng|nguyện vọng
+晕|yūn|vựng
+运气|yùnqi|vận khí
+运输|yùnshū|vận thâu
+运用|yùnyòng|vận dụng
+灾害|zāihài|tai hại
+再三|zàisān|tái tam
+赞成|zànchéng|tán thành
+赞美|zànměi|tán mỹ
+糟糕|zāogāo|tao cao
+造成|zàochéng|tạo thành
+则|zé|tắc
+责备|zébèi|trách bị
+摘|zhāi|trích
+粘贴|zhāntiē|niêm thiếp
+展开|zhǎnkāi|triển khai
+展览|zhǎnlǎn|triển lãm
+占线|zhànxiàn|chiếm tuyến
+战争|zhànzhēng|chiến tranh
+长途|chángtú|trường đồ
+涨|zhǎng|trướng
+掌握|zhǎngwò|chưởng ác
+账户|zhànghù|trướng hộ
+招待|zhāodài|chiêu đãi
+召开|zhàokāi|triệu khai
+照常|zhàocháng|chiếu thường
+哲学|zhéxué|triết học
+着凉|zháoliáng|trước lương
+针对|zhēnduì|châm đối
+珍惜|zhēnxī|trân tích
+真理|zhēnlǐ|chân lý
+真实|zhēnshí|chân thực
+诊断|zhěnduàn|chẩn đoạn
+枕头|zhěntou|chẩm đầu
+阵|zhèn|trận
+振动|zhèndòng|chấn động
+争论|zhēnglùn|tranh luận
+争取|zhēngqǔ|tranh thủ
+征求|zhēngqiú|trưng cầu
+挣钱|zhèngqián|tranh tiền
+睁|zhēng|tranh
+整个|zhěnggè|chỉnh cá
+整体|zhěngtǐ|chỉnh thể
+正|zhèng|chính
+证件|zhèngjiàn|chứng kiện
+证据|zhèngjù|chứng cứ
+政策|zhèngcè|chính sách
+政府|zhèngfǔ|chính phủ
+政治|zhèngzhì|chính trị
+支|zhī|chi
+支票|zhīpiào|chi phiếu
+执行|zhíxíng|chấp hành
+执照|zhízhào|chấp chiếu
+直|zhí|trực
+指导|zhǐdǎo|chỉ đạo
+指挥|zhǐhuī|chỉ huy
+至今|zhìjīn|chí kim
+至于|zhìyú|chí ư
+制定|zhìdìng|chế định
+制度|zhìdù|chế độ
+制作|zhìzuò|chế tác
+治疗|zhìliáo|trị liệu
+秩序|zhìxù|trật tự
+智慧|zhìhuì|trí tuệ
+中介|zhōngjiè|trung giới
+中心|zhōngxīn|trung tâm
+中旬|zhōngxún|trung tuần
+钟|zhōng|chung
+重|zhòng|trọng
+重复|chóngfù|trùng phức
+重量|zhòngliàng|trọng lượng
+周到|zhōudào|chu đáo
+竹子|zhúzi|trúc tử
+逐步|zhúbù|trục bộ
+主持|zhǔchí|chủ trì
+主观|zhǔguān|chủ quan
+主人|zhǔrén|chủ nhân
+主席|zhǔxí|chủ tịch
+主张|zhǔzhāng|chủ trương
+煮|zhǔ|chử
+嘱咐|zhǔfù|chúc phó
+注册|zhùcè|chú sách
+祝福|zhùfú|chúc phúc
+抓紧|zhuājǐn|trảo khẩn
+专家|zhuānjiā|chuyên gia
+专心|zhuānxīn|chuyên tâm
+转变|zhuǎnbiàn|chuyển biến
+转告|zhuǎngào|chuyển cáo
+装|zhuāng|trang
+装饰|zhuāngshì|trang sức
+状况|zhuàngkuàng|trạng huống
+状态|zhuàngtài|trạng thái
+追求|zhuīqiú|truy cầu
+咨询|zīxún|tư tuân
+姿势|zīshì|tư thế
+资格|zīgé|tư cách
+资金|zījīn|tư kim
+资料|zīliào|tư liệu
+资源|zīyuán|tư nguyên
+紫|zǐ|tử
+字幕|zìmù|tự mạc
+自从|zìcóng|tự tòng
+自动|zìdòng|tự động
+自豪|zìháo|tự hào
+自觉|zìjué|tự giác
+自私|zìsī|tự tư
+自信|zìxìn|tự tín
+自由|zìyóu|tự do
+自愿|zìyuàn|tự nguyện
+宗教|zōngjiào|tông giáo
+综合|zōnghé|tổng hợp
+总裁|zǒngcái|tổng tài
+总共|zǒnggòng|tổng cộng
+总理|zǒnglǐ|tổng lý
+总算|zǒngsuàn|tổng toán
+总统|zǒngtǒng|tổng thống
+总之|zǒngzhī|tổng chi
+阻止|zǔzhǐ|trở chỉ
+组合|zǔhé|tổ hợp
+祖国|zǔguó|tổ quốc
+祖先|zǔxiān|tổ tiên
+最初|zuìchū|tối sơ
+罪犯|zuìfàn|tội phạm
+醉|zuì|túy
+尊敬|zūnjìng|tôn kính
+遵守|zūnshǒu|tuân thủ
+作品|zuòpǐn|tác phẩm
+作为|zuòwéi|tác vi
+作文|zuòwén|tác văn
+百分之|bǎifēnzhī|bách phân chi
+出现|chūxiàn|xuất hiện
+得|děi|đắc
+低|dī|đê
+刚|gāng|cương
+果汁|guǒzhī|quả trấp
+举行|jǔxíng|cử hành
+空儿|kòngr|khống
+葡萄|pútao|bồ đào
+生意|shēngyi|sinh ý
+使|shǐ|sử
+糖|táng|đường
+修理|xiūlǐ|tu lý
+研究|yánjiū|nghiên cứu
+以为|yǐwéi|dĩ vi
+作家|zuòjiā|tác gia
+按|àn|án
+保|bǎo|bảo
+笔试|bǐshì|bút thí
+变|biàn|biến
+不同|bùtóng|bất đồng
+餐|cān|xan
+长期|chángqī|trường kỳ
+成|chéng|thành
+处|chù|xứ
+窗|chuāng|song
+得到|dédào|đắc đáo
+堵|dǔ|đổ
+父母|fùmǔ|phụ mẫu
+感到|gǎndào|cảm đáo
+购|gòu|cấu
+购买|gòumǎi|cấu mãi
+货|huò|hóa
+加|jiā|gia
+价钱|jiàqián|giá tiền
+奖|jiǎng|thưởng
+街|jiē|nhai
+美|měi|mỹ
+面试|miànshì|diện thí
+女性|nǚxìng|nữ tính
+普通|pǔtōng|phổ thông
+商场|shāngchǎng|thương trường
+身边|shēnbiān|thân biên
+体育馆|tǐyùguǎn|thể dục quán
+小朋友|xiǎopéngyou|tiểu bằng hữu
+校园|xiàoyuán|hiệu viên
+新鲜感|xīnxiāngǎn|tân tiên cảm
+有关|yǒuguān|hữu quan
+咱|zán|ta
+折|zhé|chiết
+纸|zhǐ|chỉ
+祝|zhù|chúc
+做客|zuòkè|tố khách
+表示|biǎoshì|biểu thị
+表演|biǎoyǎn|biểu diễn
+厨房|chúfáng|trù phòng
+词语|cíyǔ|từ ngữ
+地点|dìdiǎn|địa điểm
+赶|gǎn|cản
+敢|gǎn|cảm
+高速公路|gāosù gōnglù|cao tốc công lộ
+互联网|hùliánwǎng|hỗ liên võng
+空|kōng|không
+旅行|lǚxíng|lữ hành
+暖|nuǎn|noãn
+普通话|pǔtōnghuà|phổ thông thoại
+弹钢琴|tán gāngqín|đàn cương cầm
+停|tíng|đình
+无法|wúfǎ|vô pháp
+相同|xiāngtóng|tương đồng
+眼镜|yǎnjìng|nhãn kính
+云|yún|vân
+照|zhào|chiếu
+纸袋|zhǐdài|chỉ đại
+转|zhuǎn|chuyển
+左右|zuǒyòu|tả hữu
+作用|zuòyòng|tác dụng
+笔记|bǐjì|bút ký
+表|biǎo|biểu
+部|bù|bộ
+春游|chūnyóu|xuân du
+袋子|dàizi|đại tử
+改|gǎi|cải
+关注|guānzhù|quan chú
+海|hǎi|hải
+环保|huánbǎo|hoàn bảo
+极了|jíle|cực liễu
+加油|jiāyóu|gia du
+减|jiǎn|giảm
+减轻|jiǎnqīng|giảm khinh
+科技|kējì|khoa kỹ
+垃圾|lājī|lạp sắc
+理发店|lǐfàdiàn|lý phát điếm
+例子|lìzi|lệ tử
+凉茶|liángchá|lương trà
+另|lìng|lánh
+美好|měihǎo|mỹ hảo
+奇特|qítè|kỳ đặc
+气温|qìwēn|khí ôn
+全|quán|toàn
+受|shòu|thụ
+数|shù|số
+填|tián|điền
+同样|tóngyàng|đồng dạng
+小区|xiǎoqū|tiểu khu
+信|xìn|tín
+兴趣|xìngqù|hứng thú
+牙刷|yáshuā|nha loát
+养|yǎng|dưỡng
+有效|yǒuxiào|hữu hiệu
+有限|yǒuxiàn|hữu hạn
+约|yuē|ước
+增|zēng|tăng
+倒|dào|đáo
+哎|āi|ai
+暗暗|àn'àn|ám ám
+熬夜|áoyè|ngao dạ
+半夜|bànyè|bán dạ
+抱怨|bàoyuàn|bão oán
+播放|bōfàng|bá phóng
+不行|bùxíng|bất hành
+采用|cǎiyòng|thái dụng
+差距|chājù|sai cự
+差异|chāyì|sai dị
+称|chēng|xưng
+迟早|chízǎo|trì tảo
+出自|chūzì|xuất tự
+词汇|cíhuì|từ vựng
+低落|dīluò|đê lạc
+断断续续|duànduànxùxù|đoạn đoạn tục tục
+疯|fēng|phong
+光线|guāngxiàn|quang tuyến
+好客|hàokè|hiếu khách
+后背|hòubèi|hậu bối
+呼朋唤友|hūpéng-huànyǒu|hô bằng hoán hữu
+滑|huá|hoạt
+或许|huòxǔ|hoặc hứa
+击|jī|kích
+即|jí|tức
+节食|jiéshí|tiết thực
+戒|jiè|giới
+靠|kào|kháo
+啦|la|lạp
+老婆|lǎopo|lão bà
+类型|lèixíng|loại hình
+连续|liánxù|liên tục
+临|lín|lâm
+令|lìng|lệnh
+轮|lún|luân
+明明|míngmíng|minh minh
+闹钟|nàozhōng|náo chung
+碰|pèng|bính
+签|qiān|thiêm
+人民|rénmín|nhân dân
+日子|rìzi|nhật tử
+伤害|shānghài|thương hại
+摄影师|shèyǐngshī|nhiếp ảnh sư
+守岁|shǒusuì|thủ tuế
+首|shǒu|thủ
+随手|suíshǒu|tùy thủ
+淘气|táoqì|đào khí
+投篮|tóulán|đầu lam
+投入|tóurù|đầu nhập
+外公|wàigōng|ngoại công
+为|wéi|vi
+位于|wèiyú|vị ư
+胃口|wèikǒu|vị khẩu
+文学家|wénxuéjiā|văn học gia
+文字|wénzì|văn tự
+勿|wù|vật
+写作|xiězuò|tả tác
+牙齿|yáchǐ|nha xỉ
+一再|yízài|nhất tái
+于|yú|vu
+占|zhàn|chiếm
+长辈|zhǎngbèi|trưởng bối
+着火|zháohuǒ|trước hỏa
+挣|zhèng|tranh
+志愿者|zhìyuànzhě|chí nguyện giả
+重大|zhòngdà|trọng đại
+装修|zhuāngxiū|trang tu
+追|zhuī|truy
+自杀|zìshā|tự sát
+组|zǔ|tổ
+作战|zuòzhàn|tác chiến
+系|jì|hệ
+报社|bàoshè|báo xã
+悲伤|bēishāng|bi thương
+冰激凌|bīngjīlíng|băng kích lăng
+潮湿|cháoshī|triều thấp
+成人|chéngrén|thành nhân
+池塘|chítáng|trì đường
+出示|chūshì|xuất thị
+粗糙|cūcāo|thô tháo
+大厦|dàshà|đại hạ
+岛屿|dǎoyǔ|đảo tự
+废|fèi|phế
+归纳|guīnà|quy nạp
+挤|jǐ|tễ
+假设|jiǎshè|giả thiết
+健身|jiànshēn|kiện thân
+交往|jiāowǎng|giao vãng
+尽快|jǐnkuài|tận khoái
+经商|jīngshāng|kinh thương
+橘子|júzi|quýt tử
+开水|kāishuǐ|khai thủy
+库|kù|khố
+夸张|kuāzhāng|khoa trương
+狂|kuáng|cuồng
+昆虫|kūnchóng|côn trùng
+朗读|lǎngdú|lãng độc
+冷淡|lěngdàn|lạnh đạm
+媒体|méitǐ|môi thể
+梦想|mèngxiǎng|mộng tưởng
+敏感|mǐngǎn|mẫn cảm
+难免|nánmiǎn|nan miễn
+内部|nèibù|nội bộ
+嗯|ńg|ân
+培训|péixùn|bồi huấn
+平安|píng'ān|bình an
+起|qǐ|khởi
+轻易|qīngyì|khinh dịch
+色彩|sècǎi|sắc thái
+商务|shāngwù|thương vụ
+生长|shēngzhǎng|sinh trưởng
+摔倒|shuāidǎo|suất đảo
+随身|suíshēn|tùy thân
+特色|tèsè|đặc sắc
+网络|wǎngluò|võng lạc
+无所谓|wúsuǒwèi|vô sở vị
+吸取|xīqǔ|hấp thủ
+消极|xiāojí|tiêu cực
+押金|yājīn|áp kim
+一律|yílǜ|nhất luật
+印刷|yìnshuā|ấn loát
+用功|yònggōng|dụng công
+员工|yuángōng|viên công
+在乎|zàihu|tại hồ
+在于|zàiyú|tại ư
+种类|zhǒnglèi|chủng loại
+主题|zhǔtí|chủ đề
+抓|zhuā|trảo
+高|Gāo|cao
+李|Lǐ|lý
+李进|Lǐ Jìn|lý tiến
+孙月|Sūn Yuè|tôn nguyệt
+王静|Wáng Jìng|vương tĩnh
+星星|xīngxing|tinh tinh
+林|Lín|lâm
+马克|Mǎkè|mã khắc
+上海|Shànghǎi|thượng hải
+夏|Xià|hạ
+张远|Zhāng Yuǎn|trương viễn
+马|Mǎ|mã
+小雨|Xiǎoyǔ|tiểu vũ
+王|Wáng|vương
+并|bìng|tịnh
+制冷|zhìlěng|chế lạnh
+会员卡|huìyuánkǎ|hội viên tạp
+既|jì|ký
+精神|jīngshén|tinh thần
+流血|liúxuè|lưu huyết
+爱迪生|Àidíshēng|ái địch sinh
+王红|Wáng Hóng|vương hồng
+大卫|Dàwèi|đại vệ
+事半功倍|shìbàn-gōngbèi|sự bán công bội
+广东省|Guǎngdōng Shěng|quảng đông tỉnh
+安娜|Ānnà|an na
+六一儿童节|Liù-Yī Értóng Jié|lục nhất nhi đồng tiết
+香山|Xiāng Shān|hương sơn
+美人鱼|měirényú|mỹ nhân ngư
+舞蹈|wǔdǎo|vũ đạo
+长江大桥|Chángjiāng Dàqiáo|trường giang đại kiều
+首都机场|Shǒudū Jīchǎng|thủ đô cơ trường
+怪|guài|quái
+叮|dīng|đinh
+恩爱|ēn'ài|ân ái
+患难与共|huànnàn-yǔgòng|hoạn nạn dữ cộng
+评委|píngwěi|bình ủy
+入围|rùwéi|nhập vi
+瘫痪|tānhuàn|than hoán
+歪歪扭扭|wāiwāiniǔniǔ|oai oai nữu nữu
+蚊子|wénzi|văn tử
+相敬如宾|xiāngjìng-rúbīn|tương kính như tân
+串|chuàn|xuyến
+扑|pū|phác
+铺|pū|phô
+澳大利亚|Àodàlìyà|úc đại lợi á
+新西兰|Xīnxīlán|tân tây lan
+翟峰|Zhái Fēng|trạch phong
+二手|èrshǒu|nhị thủ
+帆船|fānchuán|phàm thuyền
+海里|hǎilǐ|hải lý
+航行|hángxíng|hàng hành
+积蓄|jīxù|tích súc
+艘|sōu|sưu
+楚国|Chǔguó|sở quốc
+春秋|Chūnqiū|xuân thu
+孔子|Kǒngzǐ|khổng tử
+子路|Zǐlù|tử lộ
+国君|guójūn|quốc quân
+美德|měidé|mỹ đức
+团圆|tuányuán|đoàn viên
+孝敬|xiàojìng|hiếu kính
+镇|zhèn|trấn
+趵突泉|Bàotū Quán|báo đột tuyền
+鲍全|Bào Quán|bào toàn
+东海龙王|Dōnghǎi Lóngwáng|đông hải long vương
+济南|Jǐnán|tể nam
+舜|Shùn|thuấn
+地势|dìshì|địa thế
+火成岩|huǒchéngyán|hỏa thành nham
+记载|jìzǎi|ký tải
+埋|mái|mai
+石灰岩|shíhuīyán|thạch hôi nham
+天然|tiānrán|thiên nhiên
+岩石|yánshí|nham thạch
+玉|yù|ngọc
+珍珠|zhēnzhū|trân châu
+七郎|Qīláng|thất lang
+夕|Xī|tịch
+怪物|guàiwu|quái vật
+箭|jiàn|tiễn
+农历|nónglì|nông lịch
+由来|yóulái|do lai
+李广|Lǐ Guǎng|lý quảng
+西汉|Xī Hàn|tây hán
+扬雄|Yáng Xióng|dương hùng
+打猎|dǎliè|đả liệp
+杆|gān|can
+将军|jiāngjūn|tương quân
+精诚所至，金石为开|jīngchéng suǒ zhì, jīnshí wèi kāi|tinh thành sở chí kim thạch vị khai
+盲人|mángrén|manh nhân
+全神贯注|quánshén-guànzhù|toàn thần quán chú
+喂养|wèiyǎng|ủy dưỡng
+橡子|xiàngzǐ|tượng tử
+寓言|yùyán|ngụ ngôn
+朝三暮四|zhāosān-mùsì|triêu tam mộ tứ
+哲学家|zhéxuéjiā|triết học gia
+菜市口|Càishìkǒu|thái thị khẩu
+稻香村|Dàoxiāngcūn|đạo hương thôn
+广和居|Guǎnghéjū|quảng hòa cư
+鲁迅|Lǔ Xùn|lỗ tấn
+《呐喊》|Nàhǎn|nột hảm
+《彷徨》|Pánghuáng|bàng hoàng
+郁达夫|Yù Dáfū|úc đạt phu
+行家|hángjia|hàng gia
+见解|jiànjiě|kiến giải
+朦胧|ménglóng|mông lung
+悠悠|yōuyōu|du du
+加利福尼亚州|Jiālìfúníyà Zhōu|gia lợi phúc ni á châu
+科恩|Kē'ēn|khoa ân
+卢米埃尔|Lúmǐ'āi'ěr|lô mễ ai nhĩ
+麦布里奇|Màibùlǐqí|mạch bố lý kỳ
+斯坦福|Sītǎnfú|tư thản phúc
+奔跑|bēnpǎo|bôn bào
+棍|gùn|côn
+青蛙|qīngwā|thanh oa
+试验|shìyàn|thí nghiệm
+瞬间|shùnjiān|thuấn gian
+蹄子|tízi|đề tử
+意识|yìshí|ý thức
+过渡|guòdù|quá độ
+机制|jīzhì|cơ chế
+清醒|qīngxǐng|thanh tỉnh
+柔和|róuhé|nhu hòa
+肾上腺素|shènshàngxiànsù|thận thượng tuyến tố
+生物|shēngwù|sinh vật
+生物钟|shēngwùzhōng|sinh vật chung
+新陈代谢|xīnchén-dàixiè|tân trần đại tạ
+血压|xuèyā|huyết áp
+刘炽平|Liú Chìpíng|lưu sí bình
+梅西|Méixī|mai tây
+腾讯|Téngxùn|đằng tấn
+微信|Wēixìn|vi tín
+张小龙|Zhāng Xiǎolóng|trương tiểu long
+称霸|chēngbà|xưng bá
+创新|chuàngxīn|sáng tân
+代言|dàiyán|đại ngôn
+颠球|diānqiú|điên cầu
+副|fù|phó
+覆盖|fùgài|phúc cái
+手笔|shǒubǐ|thủ bút
+通信|tōngxìn|thông tín
+用户|yònghù|dụng hộ
+直播|zhíbō|trực bá
+马萨诸塞州|Mǎsàzhūsài Zhōu|mã tát chư tái châu
+詹姆士·奈史密斯|Zhānmǔshì Nàishǐmìsī|chiêm mẫu sĩ nại sử mật tư
+锯|jù|cưa
+筐|kuāng|khuông
+困扰|kùnrǎo|khốn nhiễu
+栏杆|lángān|lan can
+顺畅|shùnchàng|thuận sướng
+思维|sīwéi|tư duy
+阻碍|zǔ'ài|trở ngại
+华北|Huáběi|hoa bắc
+并列|bìngliè|tịnh liệt
+封闭|fēngbì|phong bế
+金鱼|jīnyú|kim ngư
+民居|mínjū|dân cư
+起居|qǐjū|khởi cư
+情趣|qíngqù|tình thú
+四合院|sìhéyuàn|tứ hợp viện
+厢房|xiāngfáng|sương phòng
+种|zhòng|chủng
+走廊|zǒuláng|tẩu lang
+廉颇|Lián Pō|liêm pha
+秦国|Qínguó|tần quốc
+战国|Zhànguó|chiến quốc
+赵国|Zhàoguó|triệu quốc
+赵括|Zhào Kuò|triệu quát
+赵奢|Zhào Shē|triệu xa
+调动|diàodòng|điệu động
+进攻|jìngōng|tiến công
+军队|jūnduì|quân đội
+盲目|mángmù|manh mục
+任命|rènmìng|nhiệm mệnh
+散布|sànbù|tán bố
+守|shǒu|thủ
+谣言|yáoyán|dao ngôn
+阵地|zhèndì|trận địa
+纸上谈兵|zhǐshàng-tánbīng|chỉ thượng đàm binh
+波动|bōdòng|ba động
+补偿|bǔcháng|bổ thường
+放纵|fàngzòng|phóng tung
+跟踪|gēnzōng|cân tung
+就餐|jiùcān|tựu xan
+模式|móshì|mô thức
+纳入|nàrù|nạp nhập
+清晰|qīngxī|thanh tích
+摄入|shèrù|nhiếp nhập
+丹尼尔·卡内曼|Dānní'ěr Kǎnèimàn|đan ni nhĩ tạp nội mạn
+峰终定律|Fēng-Zhōng Dìnglǜ|phong chung định luật
+诺贝尔奖|Nuòbèi'ěr Jiǎng|nặc bối nhĩ thưởng
+道具|dàojù|đạo cụ
+高峰|gāofēng|cao phong
+化妆|huàzhuāng|hóa trang
+淋漓尽致|línlí-jìnzhì|lâm ly tận trí
+终点|zhōngdiǎn|chung điểm
+布局|bùjú|bố cục
+分辨|fēnbiàn|phân biện
+含意|hányì|hàm ý
+黑猩猩|hēixīngxing|hắc tinh tinh
+区域|qūyù|khu vực
+涂鸦|túyā|đồ nha
+婴儿|yīng'ér|anh nhi
+元素|yuánsù|nguyên tố
+般|bān|ban
+擀|gǎn|cán
+糊|hú|hồ
+焦|jiāo|tiêu
+搅拌|jiǎobàn|giảo bạn
+可口|kěkǒu|khả khẩu
+淋|lín|lâm
+萝卜|luóbo|la bặc
+赏心悦目|shǎngxīn-yuèmù|thưởng tâm duyệt mục
+少许|shǎoxǔ|thiểu hứa
+丝|sī|tơ
+痰|tán|đàm
+文火|wénhuǒ|văn hỏa
+折叠|zhédié|chiết điệp
+护国寺|Hùguósì|hộ quốc tự
+潘家园|Pānjiāyuán|phan gia viên
+搭|dā|đáp
+毫无|háowú|hào vô
+连环画|liánhuánhuà|liên hoàn họa
+棚子|péngzi|bằng tử
+收藏|shōucáng|thu tàng
+摊|tān|than
+题材|tícái|đề tài
+砖头|zhuāntou|chuyên đầu
+北京师范大学|Běijīng Shīfàn Dàxué|bắc kinh sư phạm đại học
+理查德·希尔斯|Lǐchádé Xī'ěrsī|lý tra đức hy nhĩ tư
+《说文解字》|Shuōwén Jiězì|thuyết văn giải tự
+查询|cháxún|tra tuân
+创办|chuàngbàn|sáng biện
+繁体字|fántǐzì|phồn thể tự
+方言|fāngyán|phương ngôn
+疾病|jíbìng|tật bệnh
+简体字|jiǎntǐzì|giản thể tự
+情缘|qíngyuán|tình duyên
+识别|shíbié|thức biệt
+收集|shōují|thu tập
+微博|wēibó|vi bác
+演变|yǎnbiàn|diễn biến
+真相|zhēnxiàng|chân tướng
+灰姑娘|Huīgūniang|hôi cô nương
+《卖火柴的小女孩儿》|Mài Huǒchái de Xiǎo Nǚháir|mại hỏa sài đích tiểu nữ hài
+倾向|qīngxiàng|khuynh hướng
+人性|rénxìng|nhân tính
+童话|tónghuà|đồng thoại
+王宫|wánggōng|vương cung
+拥有|yōngyǒu|ủng hữu
+洛杉矶|Luòshānjī|lạc sam ky
+牛津大学|Niújīn Dàxué|ngưu tân đại học
+欧盟|Ōuméng|âu minh
+文文|Wénwen|văn văn
+夏威夷|Xiàwēiyí|hạ uy di
+让步|ràngbù|nhượng bộ
+隐约|yǐnyuē|ẩn ước
+郝琳硕|Hǎo Línshuò|hác lâm thạc
+云南|Yúnnán|vân nam
+赵福根|Zhào Fúgēn|triệu phúc căn
+家访|jiāfǎng|gia phỏng
+留守|liúshǒu|lưu thủ
+排练|páiliàn|bài luyện
+青壮年|qīngzhuàngnián|thanh tráng niên
+支教|zhījiào|chi giáo
+舱|cāng|thương
+沉|chén|trầm
+返航|fǎnháng|phản hàng
+风浪|fēnglàng|phong lãng
+负重|fùzhòng|phụ trọng
+根基|gēnjī|căn cơ
+和尚|héshang|hòa thượng
+猛烈|měngliè|mãnh liệt
+深渊|shēnyuān|thâm uyên
+万丈|wànzhàng|vạn trượng
+效应|xiàoyìng|hiệu ứng
+比尔·盖茨|Bǐ'ěr Gàicí|tỷ nhĩ cái tỳ
+印加|Yìnjiā|ấn gia
+被动|bèidòng|bị động
+闭关|bìguān|bế quan
+丛林|cónglín|tùng lâm
+得罪|dézuì|đắc tội
+反省|fǎnxǐng|phản tỉnh
+雇|gù|cố
+健步如飞|jiànbù-rúfēi|kiện bộ như phi
+来|lái|lai
+灵魂|línghún|linh hồn
+忙碌|mánglù|mang lục
+奴隶|núlì|nô lệ
+习俗|xísú|tập tục
+虚伪|xūwěi|hư ngụy
+一连|yìlián|nhất liên
+哲理|zhélǐ|triết lý
+不假思索|bùjiǎ-sīsuǒ|bất giả tư sách
+犯|fàn|phạm
+服气|fúqì|phục khí
+过于|guòyú|quá ư
+局|jú|cục
+屡|lǚ|lũ
+心态|xīntài|tâm thái
+《非你莫属》|Fēi Nǐ Mò Shǔ|phi nễ mạc thuộc
+国贸|Guómào|quốc mậu
+鼓楼大街|Gǔlóu Dàjiē|cổ lâu đại nhai
+刘辰|Liú Chén|lưu thần
+天安门东|Tiān'ānmén Dōng|thiên an môn đông
+天津卫视|Tiānjīn Wèishì|thiên tân vệ thị
+才艺|cáiyì|tài nghệ
+顾问|gùwèn|cố vấn
+就业|jiùyè|tựu nghiệp
+情侣|qínglǚ|tình lữ
+现场|xiànchǎng|hiện trường
+执着|zhízhuó|chấp trước
+职位|zhíwèi|chức vị
+制订|zhìdìng|chế đính
+专注|zhuānzhù|chuyên chú
+建伟|Jiànwěi|kiến vĩ
+饱和|bǎohé|bão hòa
+诚信|chéngxìn|thành tín
+倒闭|dǎobì|đảo bế
+额|é|ngạch
+垮|kuǎ|khỏa
+垄断|lǒngduàn|lũng đoạn
+生态|shēngtài|sinh thái
+适当|shìdàng|thích đáng
+维持|wéichí|duy trì
+存活|cúnhuó|tồn hoạt
+活力|huólì|hoạt lực
+佳|jiā|giai
+鲇鱼|niányú|niêm ngư
+潜力|qiánlì|tiềm lực
+沙丁鱼|shādīngyú|sa đinh ngư
+天敌|tiāndí|thiên địch
+挖掘|wājué|oạt quật
+旺盛|wàngshèng|vượng thịnh
+危机|wēijī|nguy cơ
+无意|wúyì|vô ý
+八成|bāchéng|bát thành
+门槛|ménkǎn|môn hạm
+请愿书|qǐngyuànshū|thỉnh nguyện thư
+社区|shèqū|xã khu
+身段|shēnduàn|thân đoạn
+值班|zhíbān|trị ban
+车祸|chēhuò|xa họa
+洪水|hóngshuǐ|hồng thủy
+生存|shēngcún|sinh tồn
+尾气|wěiqì|vĩ khí
+欧洲环境保护署|Ōuzhōu Huánjìng Bǎohù Shǔ|âu châu hoàn cảnh bảo hộ thự
+佩·詹森|Pèi Zhānsēn|bội chiêm sâm
+不妨|bùfáng|bất phương
+根治|gēnzhì|căn trị
+家常|jiācháng|gia thường
+图|tú|đồ
+招儿|zhāor|chiêu
+斑|bān|ban
+保养|bǎoyǎng|bảo dưỡng
+充当|chōngdāng|sung đương
+寄生|jìshēng|ký sinh
+坑|kēng|khanh
+老鹰|lǎoyīng|lão ưng
+区分|qūfēn|khu phân
+沙子|shāzi|sa tử
+洗礼|xǐlǐ|tẩy lễ
+知更鸟|zhīgēngniǎo|tri canh điểu
+啄|zhuó|trác
+抽|chōu|trừu
+汗腺|hànxiàn|hãn tuyến
+毛孔|máokǒng|mao khổng
+冒|mào|mạo
+梢|shāo|sao
+释放|shìfàng|thích phóng
+炎热|yánrè|viêm nhiệt
+荫凉|yìnliáng|ấm lương
+蒸腾|zhēngténg|chưng đằng
+枝干|zhīgàn|chi cán
+老舍|Lǎo Shě|lão xả
+暴雨|bàoyǔ|bạo vũ
+分享|fēnxiǎng|phân hưởng
+回报|huíbào|hồi báo
+菊花|júhuā|cúc hoa
+乐趣|lèqù|lạc thú
+抢救|qiǎngjiù|thưởng cứu
+施肥|shīféi|thi phì
+昙花|tánhuā|đàm hoa
+砸|zá|tạp
