@@ -276,13 +276,31 @@ function bindLv(after){$$('#lvseg button').forEach(b=>b.onclick=()=>{S.set.lv=b.
 function progBar(P){const m=P.filter(w=>st(w)==='mastered').length,l=P.filter(w=>st(w)==='learning').length;
   return {m,l,n:P.length-m-l,html:'<div class="bar"><i class="m" style="width:'+(m/P.length*100)+'%"></i><i class="l" style="width:'+(l/P.length*100)+'%"></i></div>'};}
 
+/* ---------- app này đã gộp vào app HSK 4: chuyển tiến độ sang đó ---------- */
+const NEWAPP='https://hsk4-app.netlify.app';
+/* mã chuyển: 1.<tổng số từ>.<thứ tự từ>-<hộp>-<ngày ôn>-<số lần sai>_…  (mỗi mục viết theo cơ số 36) */
+function moveCode(){const b=n=>Math.max(0,Math.round(n||0)).toString(36);
+  const a=WORDS.filter(w=>pg(w)&&pg(w).b>0).map(w=>{const p=pg(w);return [w.id,Math.min(p.b,MASTER),p.d,p.w].map(b).join('-');});
+  return a.length?'1.'+WORDS.length+'.'+a.join('_'):'';}
+function moveCard(){const n=WORDS.filter(w=>pg(w)&&pg(w).b>0).length;
+  return '<div class="card"><h2>App này đã gộp vào app HSK 4</h2><p class="small" style="margin:0 0 10px">Từ vựng HSK 5 giờ học chung một chỗ với HSK 4, có thêm trò chơi, viết chữ và đồng bộ giữa các máy. '+
+    (n?'Bạn đang có tiến độ của <b>'+n+' từ</b> ở đây, bấm nút để mang sang. Tiến độ ở app này vẫn giữ nguyên.':'')+'</p><div class="row">'+
+    (n?'<button class="btn pri" id="mvgo">Chuyển tiến độ sang app HSK 4</button><button class="btn" id="mvcp">Chép mã chuyển</button>':'<a class="btn pri" style="text-decoration:none" href="'+NEWAPP+'/hsk5">Mở app HSK 4</a>')+
+    '</div><div id="mvmsg" class="small muted" style="margin-top:8px"></div></div>';}
+function bindMove(){
+  const go=$('#mvgo'),cp=$('#mvcp');
+  if(go)go.onclick=()=>{location.href=NEWAPP+'/chuyen-tien-do/#chuyen/'+moveCode();};
+  if(cp)cp.onclick=()=>{const c=moveCode(),ok=()=>{$('#mvmsg').innerHTML='Đã chép. Mở app HSK 4, vào trang Từ vựng HSK 5, bấm “Đã học ở app Từ vựng HSK 4–5 cũ?” rồi dán mã.';};
+    const tay=()=>{$('#mvmsg').innerHTML='Máy không cho chép tự động. Hãy chọn hết và chép mã này:<textarea readonly rows="3" style="width:100%;margin-top:6px"></textarea>';const t=$('#mvmsg textarea');t.value=c;t.select();};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(c).then(ok,tay);else tay();};}
+
 /* ---------- trang Học ---------- */
 function renderHome(){
   rollDay();
   const P=pool(),due=dueList(P),nw=newList(P);
   const left=Math.max(0,S.set.newPerDay-S.day.newCount),nNew=Math.min(left,nw.length);
   const pb=progBar(P);
-  let h='<div class="card">'+lvSeg()+
+  let h=moveCard()+'<div class="card">'+lvSeg()+
     '<div class="today"><div><b>'+due.length+'</b><span>từ cần ôn hôm nay</span></div><div><b>'+nNew+'</b><span>từ mới hôm nay</span></div></div>';
   if(due.length||nNew) h+='<button class="btn pri big" id="go">▶ Bắt đầu học</button>'+(nNew?'<p class="small muted" style="margin:8px 0 0;text-align:center">Từ mới lấy lần lượt theo bài, đang ở: '+esc(where(nw[0]))+'</p>':'');
   else h+='<div class="note">✅ Hôm nay bạn đã xong phần ôn và từ mới. '+(nw.length?'Muốn học thêm thì bấm nút dưới.':'Bạn đã học hết từ của cấp này!')+'</div>'+
@@ -306,7 +324,7 @@ function renderHome(){
     '5. <b>Đã thuộc</b>: từ nào vượt qua đủ 5 mốc mới được tính là <b>đã thuộc</b> và thôi không hỏi nữa.</div>'+
     '<p class="small muted keys" style="margin:8px 0 0">Phím tắt trên máy tính: 1–4 chọn đáp án, Enter để tiếp tục.</p></div>';
   $('#app').innerHTML=h;
-  bindLv(renderHome);
+  bindMove();bindLv(renderHome);
   const go=$('#go');if(go)go.onclick=()=>startSession(due.slice(0,200).map(w=>w.id),nw.slice(0,nNew).map(w=>w.id),{title:'Bài học hôm nay'});
   const more=$('#more');if(more)more.onclick=()=>startSession([],nw.slice(0,10).map(w=>w.id),{title:'Học thêm từ mới'});
   $$('.lesson').forEach(b=>b.onclick=()=>lessonModal(b.dataset.u));

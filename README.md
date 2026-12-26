@@ -4,6 +4,8 @@ App học từ vựng HSK 4 + HSK 5 xếp theo từng bài của **HSK 标准教
 
 Mở app: https://vanlinh98bn.github.io/hsk45-tu-vung/
 
+> App này đã gộp vào app HSK 4: https://hsk4-app.netlify.app/hsk5. Nút **Chuyển tiến độ sang app HSK 4** ở đầu trang mang tiến độ sang. Mã chuyển dùng số thứ tự của từ, nên đừng đổi thứ tự hoặc thêm bớt từ trong `nguon/`.
+
 - Mỗi bài gồm từ mới trong bảng từ cuối sách của bài đó, kèm **từ mở rộng** (超纲词 ngoài đề cương, 专名 tên riêng) để tham khảo.
 - Từ HSK 2.0 (2012) không có trong bảng từ của giáo trình được xếp ở mục **ngoài giáo trình**, chia nhóm 20 từ.
 - Tiến độ của bản cũ tự chuyển sang, file sao lưu cũ vẫn nhập được.
